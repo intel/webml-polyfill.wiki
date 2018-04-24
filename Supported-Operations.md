@@ -1,4 +1,4 @@
-| Op | WASM | WebGL2 | NNAPI | MPS |
+| Op Type | WASM | WebGL2 | NNAPI | MPS |
 |----|------|--------|-------|-----|
 | ADD | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:|
 | AVERAGE_POOL_2D | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |
