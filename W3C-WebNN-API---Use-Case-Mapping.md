@@ -12,5 +12,5 @@ W3C WebNN API High-Level Use Cases | WebML Polyfill Examples
 [Machine Translation](https://webmachinelearning.github.io/webnn/#usecase-translation) | |
 [Emotion Analysis](https://webmachinelearning.github.io/webnn/#usecase-emotion-analysis) | |
 [Video Summarization](https://webmachinelearning.github.io/webnn/#usecase-video-summalization) | |
-| [Image Classification](https://github.com/intel/webml-polyfill/tree/master/examples/image_classification) |
-| [Object Detection](https://github.com/intel/webml-polyfill/tree/master/examples/object_detection) |
+ -- | [Image Classification](https://github.com/intel/webml-polyfill/tree/master/examples/image_classification) |
+ -- | [Object Detection](https://github.com/intel/webml-polyfill/tree/master/examples/object_detection) |
