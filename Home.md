@@ -1,6 +1,10 @@
 Welcome to the webml-polyfill wiki!
 
-## Test Result
+## Features
+
+* [W3C WebNN API Use Case Mapping](https://github.com/intel/webml-polyfill/wiki/W3C-WebNN-API---Use-Case-Mapping)
+
+## Test
 * [WebML Examples Results on Different Backends and Platforms](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms)
 
 ## Reference
