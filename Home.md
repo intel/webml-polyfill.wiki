@@ -1,6 +1,4 @@
-Welcome to the webml-polyfill wiki!
-
-## Features
+## Feature
 
 * [W3C WebNN API Use Case Mapping](https://github.com/intel/webml-polyfill/wiki/W3C-WebNN-API---Use-Case-Mapping)
 
