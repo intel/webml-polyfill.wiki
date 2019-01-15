@@ -1,6 +1,6 @@
 ## Computer Vision based use cases
 
-W3C WebNN API High-Level Use Cases | WebML Polyfill Examples | Models 
+W3C WebNN API<br>High-Level Use Cases | WebML Polyfill Examples | Models 
 -- | -- | -- |
 -- | [Image Classification](https://github.com/intel/webml-polyfill/tree/master/examples/image_classification) |
 [Person Detection](https://webmachinelearning.github.io/webnn/#usecase-person-detection) | [Object Detection](https://github.com/intel/webml-polyfill/tree/master/examples/object_detection)  | [SSD](https://webmachinelearning.github.io/webnn/#biblio-ssd) [Yolo](https://webmachinelearning.github.io/webnn/#biblio-yolo)
@@ -14,7 +14,7 @@ W3C WebNN API High-Level Use Cases | WebML Polyfill Examples | Models
  
 ## Text based use cases
  
-W3C WebNN API High-Level Use Cases | WebML Polyfill Examples | Models 
+W3C WebNN API<br>High-Level Use Cases | WebML Polyfill Examples | Models 
 -- | -- | -- |
 [Image Captioning](https://webmachinelearning.github.io/webnn/#usecase-image-captioning) | |[im2txt](https://webmachinelearning.github.io/webnn/#biblio-im2txt)
 [Machine Translation](https://webmachinelearning.github.io/webnn/#usecase-translation) | |[GNMT](https://webmachinelearning.github.io/webnn/#biblio-gnmt) [OpenNMT](https://webmachinelearning.github.io/webnn/#biblio-opennmt)
