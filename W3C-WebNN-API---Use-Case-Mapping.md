@@ -1,3 +1,4 @@
+## Computer Vision based use cases
 
 W3C WebNN API High-Level Use Cases | WebML Polyfill Examples | Models 
 -- | -- | -- |
@@ -9,9 +10,13 @@ W3C WebNN API High-Level Use Cases | WebML Polyfill Examples | Models
 [Facial Landmark Detection](https://webmachinelearning.github.io/webnn/#usecase-facial-landmarks) | |[FAN](https://webmachinelearning.github.io/webnn/#biblio-fan)
 [Style Transfer](https://webmachinelearning.github.io/webnn/#usecase-style-transfer) | |[ContextualLoss](https://webmachinelearning.github.io/webnn/#biblio-contextualloss)[PairedCycleGAN](https://webmachinelearning.github.io/webnn/#biblio-pairedcyclegan)
 [Super Resolution](https://webmachinelearning.github.io/webnn/#usecase-super-resolution) | |[SRGAN](https://webmachinelearning.github.io/webnn/#biblio-srgan)
+
+ 
+## Text based use cases
+ 
+W3C WebNN API High-Level Use Cases | WebML Polyfill Examples | Models 
+-- | -- | -- |
 [Image Captioning](https://webmachinelearning.github.io/webnn/#usecase-image-captioning) | |[im2txt](https://webmachinelearning.github.io/webnn/#biblio-im2txt)
 [Machine Translation](https://webmachinelearning.github.io/webnn/#usecase-translation) | |[GNMT](https://webmachinelearning.github.io/webnn/#biblio-gnmt) [OpenNMT](https://webmachinelearning.github.io/webnn/#biblio-opennmt)
 [Emotion Analysis](https://webmachinelearning.github.io/webnn/#usecase-emotion-analysis) | |[DeepMoji](https://webmachinelearning.github.io/webnn/#biblio-deepmoji)
 [Video Summarization](https://webmachinelearning.github.io/webnn/#usecase-video-summalization) | |[Video-Summarization-with-LSTM](https://webmachinelearning.github.io/webnn/#biblio-video-summarization-with-lstm)
-
- 
