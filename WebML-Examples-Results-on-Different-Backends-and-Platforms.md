@@ -13,8 +13,8 @@ SqueezeNet(Onnx) | Yes | Yes | Yes | Yes | [#349](https://github.com/intel/webml
 Mobilenet   v2(Onnx) | [#348](https://github.com/intel/webml-polyfill/issues/348) | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | [#430](https://github.com/intel/webml-polyfill/issues/430) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes
 ResNet50   v1(Onnx) | Yes | Yes | Yes | Yes | [#431](https://github.com/intel/webml-polyfill/issues/431) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes
 ResNet50   v2(Onnx) | Yes | Yes | Yes | Yes | [#431](https://github.com/intel/webml-polyfill/issues/431) | [#441](https://github.com/intel/webml-polyfill/issues/441) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
-Inception   v2(Onnx) | Yes | [#322](https://github.com/intel/webml-polyfill/issues/322) | Yes | Yes | [#432](https://github.com/intel/webml-polyfill/issues/432) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes
-DenseNet(Onnx) | Yes | [#322](https://github.com/intel/webml-polyfill/issues/322) | Yes | Yes | [#433](https://github.com/intel/webml-polyfill/issues/433) | [#441](https://github.com/intel/webml-polyfill/issues/441) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Inception   v2(Onnx) | [#471](https://github.com/intel/webml-polyfill/issues/471) | [#322](https://github.com/intel/webml-polyfill/issues/322) | Yes | Yes | [#432](https://github.com/intel/webml-polyfill/issues/432) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+DenseNet(Onnx) |[#471](https://github.com/intel/webml-polyfill/issues/471) | [#322](https://github.com/intel/webml-polyfill/issues/322) | Yes | Yes | [#433](https://github.com/intel/webml-polyfill/issues/433) | [#441](https://github.com/intel/webml-polyfill/issues/441) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
 PoseNet   Image | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368)  | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes
 SSD-MobileNet   Image | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368)  | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes
 
