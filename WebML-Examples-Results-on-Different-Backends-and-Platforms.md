@@ -35,8 +35,8 @@ DeepLab  224 Atrous | Yes[3] | [#368](https://github.com/intel/webml-polyfill/i
 * [3]: DeepLab only supports on Mac 10.14
 
 **Test Devices:**
-* **Mac**: MacBook Pro 10.13.6[CPU: i5-5257U @ 2.70GHZ, GPU: Intel Iris Craphics 6100, Memory: 8GB]
-* **Mac**: MacBook Pro 10.14[CPU: i5-5257U @ 2.70GHZ, GPU: Intel Iris Craphics 6100, Memory: 8GB]
-* **Linux**: Dell XPS 13[OS: Linux Ubuntu 16.04, CPU: intel i7-8550U, GPU: Intel UHD Craphics 620(Kabylake GT2), Memory: 16GB]
-* **Android**: Google Pixel 2[Android: 8.1.0, CPU: Qualcomm Snapdragon 835, GPU: Adreno 540]
-* **Windows**: Dell XPS 13[OS: Windows 10 Pro 1803, CPU:Intel i5-8250U, GPU: Intel UHD Craphics 620, Memory: 8GB]
+* **Mac**: MacBook Pro 10.13.6 [CPU: i5-5257U @ 2.70GHZ, GPU: Intel Iris Craphics 6100, Memory: 8GB]
+* **Mac**: MacBook Pro 10.14 [CPU: i5-5257U @ 2.70GHZ, GPU: Intel Iris Craphics 6100, Memory: 8GB]
+* **Linux**: Dell XPS 13 [OS: Linux Ubuntu 16.04, CPU: intel i7-8550U, GPU: Intel UHD Craphics 620(Kabylake GT2), Memory: 16GB]
+* **Android**: Google Pixel 2 [Android: 8.1.0, CPU: Qualcomm Snapdragon 835, GPU: Adreno 540]
+* **Windows**: Dell XPS 13 [OS: Windows 10 Pro 1803, CPU:Intel i5-8250U, GPU: Intel UHD Craphics 620, Memory: 8GB]
