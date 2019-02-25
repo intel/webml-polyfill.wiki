@@ -42,8 +42,7 @@ DeepLab  513 Atrous | [#447](https://github.com/intel/webml-polyfill/issues/447
 * [2]: NNAPI only supports PoseNet without atrous
 
 **Test Devices:**
-* **Mac**: MacBook Pro 10.13.6 [CPU: i5-5257U @ 2.70GHZ, GPU: Intel Iris Craphics 6100, Memory: 8GB]
-* **Linux**: Dell XPS 13 [OS: Linux Ubuntu 16.04, CPU: intel i7-8550U, GPU: Intel UHD Craphics 620(Kabylake GT2), Memory: 16GB]
-* **Windows**: Dell XPS 13 [OS: Windows 10 Pro 1803, CPU:Intel i5-8250U, GPU: Intel UHD Craphics 620, GPU Driver Version: 25.20.100.6471, Memory: 8GB]
-* **Android**: Google Pixel 2 XL[Android: 9, CPU: Qualcomm Snapdragon 835, GPU: Qualcomm Adreno 540, Memory: 4GB]
-
+* **Mac OS 10.13.6**: Device Name: MacBook Pro 10.13.6, CPU: i5-5257U @ 2.70GHZ, GPU: Intel Iris Graphics 6100, Memory: 8GB
+* **Linux Ubuntu 16.04**: Device Name: Dell XPS 13, CPU: Intel i7-8550U, GPU: Intel UHD Graphics 620(Kabylake GT2), Memory: 16GB
+* **Windows 10**: Device Name: Dell XPS 13, CPU:Intel i5-8250U, GPU: Intel UHD Graphics 620, GPU Driver Version: 25.20.100.6471, Memory: 8GB
+* **Android 9**: Device Name: Google Pixel 2 XL, CPU: Qualcomm Snapdragon 835, GPU: Qualcomm Adreno 540, Memory: 4GB
