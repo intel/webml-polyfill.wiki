@@ -1,6 +1,6 @@
 |Model\Ops|Conv|Relu|LRN|MaxPool|Reshape|Gemm|Dropout|Softmax|BatchNormalization|Unsqueeze|Mul|Add|Concat|AveragePool|GlobalAveragePool|Transpose|Sum|
 |-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|AlexNet|✓|✓|✓|✓|✓|✓|✓|✓| | | | | | | | | |
+|AlexNet|✓ (1)|✓|✓|✓|✓|✓|✓|✓| | | | | | | | | |
 |CaffeNet|✓|✓|✓|✓|✓|✓|✓|✓| | | | | | | | | |
 |DenseNet-121|✓|✓| |✓| | | | |✓|✓|✓|✓|✓|✓|✓| | |
 |GoogleNet|✓|✓|✓|✓|✓|✓|✓|✓| | | | |✓|✓| | | |
@@ -10,8 +10,9 @@
 |R-CNN ILSVRC13|✓|✓|✓|✓|✓|✓|✓| | | | | | | | | | |
 |ResNet-152v1|✓|✓| |✓| |✓| | |✓| | |✓| | |✓| | |
 |ResNet-152v2|✓|✓| |✓|✓|✓| | |✓| | |✓| | |✓| | |
-|ShuffleNet|✓|✓| |✓|✓|✓| |✓|✓| | | |✓|✓| |✓|✓|
+|ShuffleNet|✓ (1)|✓| |✓|✓|✓| |✓|✓| | | |✓|✓| |✓|✓|
 |SqueezeNet|✓|✓| |✓| | |✓|✓| | | | |✓| |✓| | |
 |ZFNet-512|✓|✓|✓|✓|✓|✓| |✓| | | | | | | | | |
-|ZFNet-512|✓|✓|✓|✓|✓|✓| |✓| | | | | | | | | |
 |VGG w/ bn|✓|✓| |✓| |✓|✓| |✓| | | | | | | | |
+
+(1) Some of the convolutions are "group convolution"
