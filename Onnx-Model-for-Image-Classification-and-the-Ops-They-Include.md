@@ -15,5 +15,6 @@
 |ZFNet-512|✓|✓|✓|✓|✓|✓| |✓| | | | | | | | | |
 |VGG w/ bn|✓|✓| |✓| |✓|✓| |✓| | | | | | | | |
 
-(1) Some of the convolutions are "group convolution"
-(2) Some of the Average Pooling contain unequal padding
+
+1. Some of the convolutions are "group convolution"
+2. Some of the Average Pooling contain unequal padding
