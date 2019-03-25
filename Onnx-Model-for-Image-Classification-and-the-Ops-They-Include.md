@@ -4,7 +4,7 @@
 |CaffeNet|✓ (1)|✓|✓|✓|✓|✓|✓|✓| | | | | | | | | |
 |DenseNet-121|✓|✓| |✓| | | | |✓|✓|✓|✓|✓|✓|✓| | |
 |GoogleNet|✓|✓|✓|✓|✓|✓|✓|✓| | | | |✓|✓| | | |
-|Inception v1|✓|✓|✓|✓|✓|✓|✓|✓| | | | |✓|✓| | | |
+|Inception v1|✓|✓|✓|✓|✓|✓|✓|✓| | | | |✓|✓ (2)| | | |
 |Inception v2|✓|✓| |✓|✓|✓| |✓|✓|✓|✓|✓|✓|✓| | | |
 |MobileNet v2-1.0|✓|✓| | |✓| | | |✓| | |✓| | |✓| | |
 |R-CNN ILSVRC13|✓ (1)|✓|✓|✓|✓|✓|✓| | | | | | | | | | |
@@ -16,3 +16,4 @@
 |VGG w/ bn|✓|✓| |✓| |✓|✓| |✓| | | | | | | | |
 
 (1) Some of the convolutions are "group convolution"
+(2) Some of the Average Pooling contain unequal padding
