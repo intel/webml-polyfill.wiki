@@ -1,7 +1,7 @@
 * **WebML-Polyfill Commit**: [0314052](https://github.com/intel/webml-polyfill/commit/031405227a2cee2264aa08fa10a2c086c93cd9be)
 * **Chromium Nightly Build**: c623981
 * **Test Devices:**
-  * **Mac OS 10.13.6**: Device Name: MacBook Pro 10.13.6, CPU: i5-5257U @ 2.70GHZ, GPU: Intel Iris Graphics 6100, Memory: 8GB
+  * **macOS 10.13.6**: Device Name: MacBook Pro 10.13.6, CPU: i5-5257U @ 2.70GHZ, GPU: Intel Iris Graphics 6100, Memory: 8GB
   * **Linux Ubuntu 16.04**: Device Name: Dell XPS 13, CPU: Intel i7-8550U, GPU: Intel UHD Graphics 620(Kabylake GT2), Memory: 16GB
   * **Windows 10**: Device Name: Dell XPS 13, CPU:Intel i5-8250U, GPU: Intel UHD Graphics 620, GPU Driver Version: 25.20.100.6471, Memory: 8GB
   * **Android 9**: Device Name: Google Pixel 2 XL, CPU: Qualcomm Snapdragon 835, GPU: Qualcomm Adreno 540, Memory: 4GB
