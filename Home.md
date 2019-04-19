@@ -1,6 +1,7 @@
 ## Feature
 
 * [W3C WebNN API Use Case Mapping](https://github.com/intel/webml-polyfill/wiki/W3C-WebNN-API---Use-Case-Mapping)
+* [Proposed Chromium Switches for Backends](https://github.com/intel/webml-polyfill/wiki/Proposed-Chromium-Switches-for-Backends)
 
 ## Test
 * [WebML Examples Results on Different Backends and Platforms](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms)
