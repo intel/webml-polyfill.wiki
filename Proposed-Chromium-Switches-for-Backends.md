@@ -4,5 +4,5 @@
 | Windows | w/o --use-dml | MKLDNN | clDNN |  |
 | Linux | --use-inference-engine | IE-MKLDNN | IE-clDNN | IE-MYRIAD |
 | Linux | w/o --use-inference-engine | MKLDNN | clDNN |  |
-| macOS | --use-mkldnn-mac | MKLDNN | MPS |  |
-| macOS | w/o --use-mkldnn-mac | BNNS | MPS |  |
+| macOS | --use-mkldnn | MKLDNN | MPS |  |
+| macOS | w/o --use-mkldnn | BNNS | MPS |  |
