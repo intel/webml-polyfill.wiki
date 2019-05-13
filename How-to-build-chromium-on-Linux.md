@@ -7,13 +7,13 @@ Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are som
 
 # Step-by-step guide
 ## 1. Install depot_tools
-* Clone the depot_tools repository:  
+* Clone the _depot_tools_ repository:  
 `$ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`
 
-* Add depot_tools to the end of your PATH (you will probably want to put this in your ~/.bashrc or ~/.zshrc). Assuming you cloned depot_tools to /path/to/depot_tools:  
+* Add depot_tools to the end of your PATH (you will probably want to put this in your _~/.bashrc_ or _~/.zshrc_). Assuming you cloned depot_tools to /path/to/depot_tools:  
 `$ export PATH="$PATH:/path/to/depot_tools"`
 
-* When cloning depot_tools to your home directory do not use ~ on PATH, otherwise gclient runhooks will fail to run. Rather, you should use either $HOME or the absolute path:  
+* When cloning depot_tools to your home directory **do not** use ~ on PATH, otherwise `gclient runhooks` will fail to run. Rather, you should use either $HOME or the absolute path:  
 `$ export PATH="$PATH:${HOME}/depot_tools"`
 
 ## 2. Get the code
@@ -23,9 +23,17 @@ Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are som
 * Clone the chromium-src repository:  
 `$ git clone https://github.com/otcshare/chromium-src.git`
 
-* Download the gclient config file (.gclient && .gclient_entries) and put them in chromium directory  
-When download completes, you can rename chromium-src to src (you can call this whatever you like):  
-`$ mv chromium-src ./src && cd src`
+* Create .gclient file and edit the file to contain the following arguments:  
+`$ vim .gclient`  
+`solutions = [`  
+`  {`  
+`    "url": "http://github.com/otcshare/chromium-src.git@webml",`  
+`    "managed": False,`  
+`    "name": "chromium-src",`  
+`    "deps_file": ".DEPS.git",`  
+`    "custom_deps": {},`  
+`  },`  
+`]`
 
 ## 3. Config the proxy (proxy needed only)
 * Make sure the proxy settings is correct in terminal:  
@@ -45,18 +53,21 @@ When download completes, you can rename chromium-src to src (you can call this w
 
 ## 4. Install additional build dependencies
 * Once you have checked out the code, and assuming you're using Ubuntu, run build/install-build-deps.sh  
-`$ ./build/install-build-deps.sh`
+`$ cd src &&./build/install-build-deps.sh`
 
-You may need to adjust the build dependencies for other distros. There are some notes at the end of this document, but we make no guarantees for their accuracy.
+You may need to adjust the build dependencies for other distros. There are some [notes](https://chromium.googlesource.com/chromium/src/+/master/docs/linux_build_instructions.md#notes) at the end of this document, but we make no guarantees for their accuracy.
 
-## 5. Run the hooks
+## 5. Update your checkout and run the hooks
+* To update an existing checkout, you can run:  
+`gclient sync`
+
 * Once you've run install-build-deps at least once, you can now run the Chromium-specific hooks, which will download additional binaries and other things you might need:  
 `$ gclient runhooks`
 
-Optional: You can also install API keys if you want your build to talk to some Google services, but this is not necessary for most development and testing purposes.
+Optional: You can also [install API keys](https://www.chromium.org/developers/how-tos/api-keys) if you want your build to talk to some Google services, but this is not necessary for most development and testing purposes.
 
 ## 6. Setting up the build
-* Chromium uses Ninja as its main build tool along with a tool called GN to generate .ninja files. You can create any number of build directories with different configurations. To create a build directory, run:  
+* Chromium uses [Ninja](https://ninja-build.org/) as its main build tool along with a tool called [GN](https://gn.googlesource.com/gn/+/master/docs/quick_start.md) to generate .ninja files. You can create any number of build directories with different configurations. To create a build directory, run:  
 `$ gn gen out/Default`
 
 * To config the flags for WebNN, run gn args out/Default and edit the file to contain the following arguments:  
