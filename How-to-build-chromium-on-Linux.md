@@ -40,10 +40,8 @@ Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are som
 `$ export http_proxy=http://proxy_addr:proxy_port`  
 `$ export https_proxy=https://proxy_addr:proxy_port`
 
-* Create .boto file:  
-`$ cd ~ && touch .boto`
-
-* Add the following config to .boto file:  
+* Create .boto file and edit the file to contain the following arguments:  
+`$ vim .boto`
 `[boto]`  
 `proxy=http://proxy_addr`  
 `proxy_port=proxy_port`
@@ -53,7 +51,7 @@ Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are som
 
 ## 4. Install additional build dependencies
 * Once you have checked out the code, and assuming you're using Ubuntu, run build/install-build-deps.sh  
-`$ cd src &&./build/install-build-deps.sh`
+`$ cd src && ./build/install-build-deps.sh`
 
 You may need to adjust the build dependencies for other distros. There are some [notes](https://chromium.googlesource.com/chromium/src/+/master/docs/linux_build_instructions.md#notes) at the end of this document, but we make no guarantees for their accuracy.
 
