@@ -42,6 +42,8 @@ Run ``$ ls `xcode-select -p`/Platforms/MacOSX.platform/Developer/SDKs`` to check
 `$ export NO_AUTH_BOTO_CONFIG="/path/to/.boto"`
 
 ## 4. Update your checkout and run the hooks
+* The remaining instructions assume you have switched to the src directory:  
+`$ cd chromium-src`
 * To update an existing checkout, you can run:  
 `$ gclient sync`
 * You can now run the Chromium-specific hooks, which will download additional binaries and other things you might need:  
