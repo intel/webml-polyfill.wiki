@@ -41,7 +41,7 @@ Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are som
 `$ export https_proxy=https://proxy_addr:proxy_port`
 
 * Create .boto file and edit the file to contain the following arguments:  
-`$ vim .boto`
+`$ vim .boto`  
 `[boto]`  
 `proxy=http://proxy_addr`  
 `proxy_port=proxy_port`
