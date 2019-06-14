@@ -18,5 +18,5 @@ W3C WebNN API<br>High-Level Use Cases | WebML Polyfill Examples | Models
 -- | -- | -- |
 [Image Captioning](https://webmachinelearning.github.io/webnn/#usecase-image-captioning) | |[im2txt](https://webmachinelearning.github.io/webnn/#biblio-im2txt)
 [Machine Translation](https://webmachinelearning.github.io/webnn/#usecase-translation) | |[GNMT](https://webmachinelearning.github.io/webnn/#biblio-gnmt) [OpenNMT](https://webmachinelearning.github.io/webnn/#biblio-opennmt)
-[Emotion Analysis](https://webmachinelearning.github.io/webnn/#usecase-emotion-analysis) | |[DeepMoji](https://webmachinelearning.github.io/webnn/#biblio-deepmoji)
+[Emotion Analysis](https://webmachinelearning.github.io/webnn/#usecase-emotion-analysis) | [Emotion Analysis](https://github.com/intel/webml-polyfill/tree/master/examples/emotion_analysis) |[DeepMoji](https://webmachinelearning.github.io/webnn/#biblio-deepmoji)
 [Video Summarization](https://webmachinelearning.github.io/webnn/#usecase-video-summalization) | |[Video-Summarization-with-LSTM](https://webmachinelearning.github.io/webnn/#biblio-video-summarization-with-lstm)
