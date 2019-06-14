@@ -1,0 +1,1 @@
+When running mkldnn on MacOS using --use-mkldnn, we need to add the environment variable `LD_LIBRARY_PATH` to tell the path of libiomp.dylib. And the libiomp.dylib is located at `Chromium.app/Content/Version/****/Chromium Framework.framework/Libraries`.
