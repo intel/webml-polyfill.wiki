@@ -4,10 +4,9 @@
 * [Proposed Chromium Switches for Backends](https://github.com/intel/webml-polyfill/wiki/Proposed-Chromium-Switches-for-Backends)
 
 ## Chromium Build Steps with WebNN 
-* [Android](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-for-Android) 
-* [Linux](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Linux) 
-* [macOS](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-macOS) 
-* [Windows](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Windows)
+
+[Android](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-for-Android)  | [Linux](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Linux)  | [macOS](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-macOS) | [Windows](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Windows)
+-------- | -------- | -------- | --------
 
 ## Test
 * [WebML Examples Results on Different Backends and Platforms](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms)
