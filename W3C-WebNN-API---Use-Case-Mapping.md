@@ -9,7 +9,7 @@ W3C WebNN API<br>High-Level Use Cases | WebML Polyfill Examples | Models
 [Face Recognition](https://webmachinelearning.github.io/webnn/#usecase-face-recognition) | | [SSD](https://webmachinelearning.github.io/webnn/#biblio-ssd) [FaceNet](https://webmachinelearning.github.io/webnn/#biblio-facenet)
 [Facial Landmark Detection](https://webmachinelearning.github.io/webnn/#usecase-facial-landmarks) | [Facial Landmark Detection](https://github.com/intel/webml-polyfill/tree/master/examples/facial_landmark_detection)|[FAN](https://webmachinelearning.github.io/webnn/#biblio-fan)
 [Style Transfer](https://webmachinelearning.github.io/webnn/#usecase-style-transfer) | |[ContextualLoss](https://webmachinelearning.github.io/webnn/#biblio-contextualloss)[PairedCycleGAN](https://webmachinelearning.github.io/webnn/#biblio-pairedcyclegan)
-[Super Resolution](https://webmachinelearning.github.io/webnn/#usecase-super-resolution) | |[SRGAN](https://webmachinelearning.github.io/webnn/#biblio-srgan)
+[Super Resolution](https://webmachinelearning.github.io/webnn/#usecase-super-resolution) | [Super Resolution](https://github.com/intel/webml-polyfill/tree/master/examples/super_resolution)|[SRGAN](https://webmachinelearning.github.io/webnn/#biblio-srgan)
 
  
 ## Text based use cases
