@@ -252,7 +252,7 @@ Tiny Yolo   v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/6
 Super   Resolution | clDNN | MKLDNN | DirectML | WASM | WebGL
 -- | -- | -- | -- | -- | --
 SRGAN 96x4 | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#843](https://github.com/intel/webml-polyfill/issues/843) | Yes | Yes
-SRGAN 128x4 | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#843](https://github.com/intel/webml-polyfill/issues/843) | Yes | [#720](https://github.com/intel/webml-polyfill/issues/720)
+SRGAN 128x4 | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#843](https://github.com/intel/webml-polyfill/issues/843) | Yes | Yes
 
 
 Emotion   Analysis | clDNN | MKLDNN | DirectML | WASM | WebGL
