@@ -121,7 +121,7 @@ MobileNet   v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes
 ResNet50   v1(OpenVINO) | Yes | Yes | Yes | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
 DenseNet   121(OpenVINO) | [#867](https://github.com/intel/webml-polyfill/issues/867) | [#255](https://github.com/intel/mkl-dnn/issues/255) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
 Inception   v2(OpenVINO) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes | Yes
-Inception   v4(OpenVINO) | Yes | Yes | Yes | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
+Inception   v4(OpenVINO) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
 
 
 
