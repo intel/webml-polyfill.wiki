@@ -5,12 +5,9 @@
 
 ## Chromium Build
 
-### Chromium Build Steps with WebNN 
+* Chromium Build Steps with WebNN API for [Windows](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Windows) / [Linux](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Linux) / [macOS](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-macOS)/ [Android](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-for-Android) 
 
-[Android](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-for-Android)  | [Linux](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Linux)  | [macOS](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-macOS) | [Windows](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Windows)
--------- | -------- | -------- | --------
-
-### [How to Run Chromium builds with WebNN API](https://github.com/intel/webml-polyfill/wiki/How-to-Run-Chromium-builds-with-WebNN-API)
+* [How to Run Chromium builds with WebNN API](https://github.com/intel/webml-polyfill/wiki/How-to-Run-Chromium-builds-with-WebNN-API)
 
 ## Test
 * [WebML Examples Results on Different Backends and Platforms](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms)
