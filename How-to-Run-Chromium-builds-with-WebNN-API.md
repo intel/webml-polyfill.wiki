@@ -8,7 +8,7 @@ macOS |   |
 Android |   | 
 
 # Note
-Before running the binaries, please note that the [Chromium Command Line Switches](https://github.com/intel/webml-polyfill/wiki/Proposed-Chromium-Switches-for-Backends) are required for enabling specific WebNN backends.
+Before running with WebNN binaries, please note that the [Chromium Command Line Switches](https://github.com/intel/webml-polyfill/wiki/Proposed-Chromium-Switches-for-Backends) are required for enabling specific WebNN backends.
 
 # How to Run
 
