@@ -72,6 +72,9 @@ and select `SUSTAINED_SPEED` backend
 | ------------------------------ | ------------- | ------------- | ------------- |
 | --use-inference-engine | IE-MKLDNN | IE-clDNN |  |
 
+### Prerequisites
+   Please follow the [steps of OpenVINO](https://github.com/intel/webml-polyfill/wiki/Steps-of-installing-OpenVINO-for-chromium-ml-on-Linux) to install the dependencies and driver 
+
 ### Steps
 Run Chromium: 
 
