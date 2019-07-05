@@ -35,7 +35,7 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 4. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means clDNN backend), and then select `Model` (e.g. MobileNet v1)
 
 ## macOS
-1. Unzip the chromium binary chromium-mac.zip you got for macOS
+1. Unzip the chromium binary chromium-mac.zip for macOS
 2. Run Chromium:
 
     `./Chromium.app/Contents/MacOS/Chromium`
@@ -44,7 +44,7 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 4. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means MPS backend), and then select `Model` (e.g. MobileNet v1)
 
 ## Android
-1. Install the chromium binary ChromePublic.apk you got for Android:
+1. Install the chromium binary ChromePublic.apk for Android:
 
    `adb install ChromePublic.apk`
 
