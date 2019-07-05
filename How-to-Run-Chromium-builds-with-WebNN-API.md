@@ -11,9 +11,6 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 # How to Run
 
 ## Windows
-### Build Prerequisites
-1. Need install and update the graphics driver
-2. Install [ Windows Insider Preview](https://insider.windows.com/en-us/) for DirectML backend
 
 ### Steps
 1. Unzip the Chromium binary chrome-win32.zip for Windows
@@ -25,14 +22,14 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 4. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples (e.g. Image Classification)
 5. Select `Backend` (e.g. `SUSTAINED_SPEED` == clDNN backend), and then select `Model` (e.g. MobileNet v1)
 
-6. DirectML backend needs append `--use-dml`:  
+6. For DirectML backend on Windows, please install [ Windows Insider Preview](https://insider.windows.com/en-us/), and it needs append `--use-dml`:  
 
    `.\chrome.exe --use-dml`
    
     and select `SUSTAINED_SPEED` backend
 
 ## Linux
-### Build Prerequisites
+### Prerequisites
    Please follow the [steps of OpenVINO](https://github.com/intel/webml-polyfill/wiki/Steps-of-installing-OpenVINO-for-chromium-ml-on-Linux) to install the dependencies and driver 
 
 ### Steps
@@ -51,7 +48,7 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 
    `/usr/bin/chromium-browser-unstable --no-sandbox --use-inference-engine`
 
-   and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER`
+   and select `SUSTAINED_SPEED` for `IE-clDNN` backned  or `FAST_SINGLE_ANSWER` for `IE-MKLDNN` backned
 
 ## macOS
 1. Unzip the chromium binary chromium-mac.zip for macOS
@@ -61,11 +58,11 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 
 3. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples (e.g. Image Classification)
 4. Select `Backend` (e.g. `SUSTAINED_SPEED` == MPS backend), and then select `Model` (e.g. MobileNet v1)
-5. For MKLDNN on macOS, please follow the [steps](https://github.com/intel/webml-polyfill/wiki/Run-MKLDNN-on-MacOS) to add environment variable, and run chromium:
+5. For MKLDNN on macOS, please follow the [steps](https://github.com/intel/webml-polyfill/wiki/Run-MKLDNN-on-MacOS) to add the environment variable, and run chromium:
 
     `./Chromium.app/Contents/MacOS/Chromium --use-mkldnn`
 
-    and select `FAST_SINGLE_ANSWER`
+    and select `FAST_SINGLE_ANSWER` backend
 
 ## Android
 1. Install the chromium binary ChromePublic.apk for Android:
