@@ -112,6 +112,11 @@ Run Chromium:
 and select `FAST_SINGLE_ANSWER` backend
 
 ## Android
+### Backend Mapping
+| Chromium Command Line| FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- |
+| w/o command line | NNAPI | NNAPI | NNAPI  |
+
 ### Steps
 1. Install the Chromium binary ChromePublic.apk for Android:
 
