@@ -17,7 +17,7 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 
    `.\chrome.exe`
 
-4. Visit https://intel.github.io/webml-polyfill/examples/ and select examples you want to try (e.g. Image Classification)
+4. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples you want to try (e.g. Image Classification)
 5. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means clDNN backend), and then select `Model` (e.g. MobileNet v1)
 
 ## Linux
@@ -31,7 +31,7 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 
    `/usr/bin/chromium-browser-unstable --no-sandbox`
 
-3. Visit https://intel.github.io/webml-polyfill/examples/ and select examples you want to try (e.g. Image Classification)
+3. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples you want to try (e.g. Image Classification)
 4. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means clDNN backend), and then select `Model` (e.g. MobileNet v1)
 
 ## macOS
@@ -40,7 +40,7 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 
     `./Chromium.app/Contents/MacOS/Chromium`
 
-3. Visit https://intel.github.io/webml-polyfill/examples/ and select examples you want to try (e.g. Image Classification)
+3. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples you want to try (e.g. Image Classification)
 4. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means MPS backend), and then select `Model` (e.g. MobileNet v1)
 
 ## Android
@@ -49,5 +49,5 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
    `adb install ChromePublic.apk`
 
 2. Open Chromium app
-3. Visit https://intel.github.io/webml-polyfill/examples/ and select examples you want to try (e.g. Image Classification)
+3. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples you want to try (e.g. Image Classification)
 4. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means NNAPI backend), and then select `Model` (e.g. MobileNet v1)
