@@ -17,7 +17,7 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 2. Open cmd.exe and go to the Chrome-bin folder
 3. Run Chromium: 
 
-   `./chrome.exe`
+   `.\chrome.exe`
 
 4. Visit https://intel.github.io/webml-polyfill/examples/
 5. Select one example(e.g. Image Classification)
