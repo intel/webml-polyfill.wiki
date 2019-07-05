@@ -22,6 +22,8 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 4. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples (e.g. Image Classification)
 5. Select `Backend` (e.g. `SUSTAINED_SPEED` == clDNN backend), and then select `Model` (e.g. MobileNet v1)
 
+## Windows with DirectML backend 
+### Prerequisites
 6. For DirectML backend on Windows, please install [ Windows Insider Preview](https://insider.windows.com/en-us/), and it needs append `--use-dml` to run Chromium:  
 
    `.\chrome.exe --use-dml`
