@@ -6,7 +6,7 @@ Windows | 10.xxxx/Insider Preview |  | Linux Ubuntu | 16.04 |
 macOS |  10.13/10.14 | |  Android | 8.1.0+ | 
 
 # Note
-The [Chromium Command Line Switches](https://github.com/intel/webml-polyfill/wiki/Proposed-Chromium-Switches-for-Backends) are required for enabling specific WebNN backends when run with WebNN API enabled Chromium binaries.
+The [Chromium Command Line](https://github.com/intel/webml-polyfill/wiki/Proposed-Chromium-Switches-for-Backends) are required for enabling specific WebNN backends when run with WebNN API enabled Chromium binaries.
 
 # How to Run
 
@@ -14,7 +14,7 @@ The [Chromium Command Line Switches](https://github.com/intel/webml-polyfill/wik
 
 ### Backend Mapping
 
-| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| Chromium Command Line| FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
 | w/o --use-dml | MKLDNN | clDNN |  |
 
@@ -31,7 +31,7 @@ The [Chromium Command Line Switches](https://github.com/intel/webml-polyfill/wik
 ## Windows with DirectML backend 
 ### Backend Mapping
 
-| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| Chromium Command Line  | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
 | --use-dml | | DirectML|  |
 
@@ -46,7 +46,7 @@ and select `SUSTAINED_SPEED` backend
 
 ## Linux
 ### Backend Mapping
-| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
 | w/o --use-inference-engine | MKLDNN | clDNN |  |
 
@@ -68,7 +68,7 @@ and select `SUSTAINED_SPEED` backend
 
 ## Linux with Inference Engine backends
 ### Backend Mapping
-| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
 | --use-inference-engine | IE-MKLDNN | IE-clDNN |  |
 
@@ -84,7 +84,7 @@ and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER`
 
 ## macOS
 ### Backend Mapping
-| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
 | w/o --use-mkldnn | BNNS | MPS |  |
 ### Steps
@@ -98,7 +98,7 @@ and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER`
 
 ## macOS with MKLDNN backend
 ### Backend Mapping
-| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
 | --use-mkldnn | MKLDNN |  |  |
 
