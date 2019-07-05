@@ -29,14 +29,27 @@ The [Chromium Command Line Switches](https://github.com/intel/webml-polyfill/wik
 5. Select `Backend` (e.g. `SUSTAINED_SPEED` == clDNN backend), and then select `Model` (e.g. MobileNet v1)
 
 ## Windows with DirectML backend 
+### Backend Mapping
+
+| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- |
+| --use-dml | | DirectML|  |
+
 ### Prerequisites
-6. For DirectML backend on Windows, please install [ Windows Insider Preview](https://insider.windows.com/en-us/), and it needs append `--use-dml` to run Chromium:  
+Install [ Windows Insider Preview](https://insider.windows.com/en-us/)
+### Steps
+Run Chromium:  
 
    `.\chrome.exe --use-dml`
-   
-    and select `SUSTAINED_SPEED` backend
+
+and select `SUSTAINED_SPEED` backend
 
 ## Linux
+### Backend Mapping
+| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- |
+| w/o --use-inference-engine | MKLDNN | clDNN |  |
+
 ### Prerequisites
    Please follow the [steps of OpenVINO](https://github.com/intel/webml-polyfill/wiki/Steps-of-installing-OpenVINO-for-chromium-ml-on-Linux) to install the dependencies and driver 
 
@@ -52,28 +65,52 @@ The [Chromium Command Line Switches](https://github.com/intel/webml-polyfill/wik
 
 3. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples (e.g. Image Classification)
 4. Select `Backend` (e.g. `SUSTAINED_SPEED` == clDNN backend), and then select `Model` (e.g. MobileNet v1)
-5. For Inference Engine backends, run Chromium: 
+
+## Linux with Inference Engine backends
+### Backend Mapping
+| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- |
+| --use-inference-engine | IE-MKLDNN | IE-clDNN |  |
+
+### Steps
+Run Chromium: 
 
    `/usr/bin/chromium-browser-unstable --no-sandbox --use-inference-engine`
 
-   and select `SUSTAINED_SPEED` for `IE-clDNN` backned  or `FAST_SINGLE_ANSWER` for `IE-MKLDNN` backned
+and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER`
 
 ## macOS
-1. Unzip the chromium binary chromium-mac.zip for macOS
+### Backend Mapping
+| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- |
+| w/o --use-mkldnn | BNNS | MPS |  |
+### Steps
+1. Unzip the Chromium binary chromium-mac.zip for macOS
 2. Run Chromium:
 
     `./Chromium.app/Contents/MacOS/Chromium`
 
 3. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples (e.g. Image Classification)
 4. Select `Backend` (e.g. `SUSTAINED_SPEED` == MPS backend), and then select `Model` (e.g. MobileNet v1)
-5. For MKLDNN on macOS, please follow the [steps](https://github.com/intel/webml-polyfill/wiki/Run-MKLDNN-on-MacOS) to add the environment variable, and run chromium:
 
-    `./Chromium.app/Contents/MacOS/Chromium --use-mkldnn`
+## macOS with MKLDNN backend
+### Backend Mapping
+| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- |
+| --use-mkldnn | MKLDNN |  |  |
 
-    and select `FAST_SINGLE_ANSWER` backend
+### Prerequisites
+Please follow the [steps](https://github.com/intel/webml-polyfill/wiki/Run-MKLDNN-on-MacOS) to add the environment variable
+### Steps
+Run Chromium:
+
+`./Chromium.app/Contents/MacOS/Chromium --use-mkldnn`
+
+and select `FAST_SINGLE_ANSWER` backend
 
 ## Android
-1. Install the chromium binary ChromePublic.apk for Android:
+### Steps
+1. Install the Chromium binary ChromePublic.apk for Android:
 
    `adb install ChromePublic.apk`
 
