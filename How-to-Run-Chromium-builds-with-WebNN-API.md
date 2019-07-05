@@ -2,7 +2,7 @@
 
 Platform  | Version  | Note  | Platform  | Version  | Note 
 -------- | -------- | -------- | -------- | -------- | -------- 
-Windows | 10.xxxx |  | Linux Ubuntu | 16.04 | 
+Windows | 10.xxxx/Insider Preview |  | Linux Ubuntu | 16.04 | 
 macOS |  10.13/10.14 | |  Android | 8.1.0+ | 
 
 # Note
