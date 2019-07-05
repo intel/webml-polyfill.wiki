@@ -18,6 +18,9 @@ The [Chromium Command Line](https://github.com/intel/webml-polyfill/wiki/Propose
 | ------------------------------ | ------------- | ------------- | ------------- |
 | w/o --use-dml | MKLDNN | clDNN |  |
 
+### Prerequisites
+Install and update graphic driver (Intel Graphic Driver)
+
 ### Steps
 1. Unzip the Chromium binary chrome-win32.zip for Windows
 2. Open cmd.exe and go to Chrome-bin folder
