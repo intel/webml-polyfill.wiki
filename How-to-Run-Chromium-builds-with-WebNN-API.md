@@ -12,6 +12,12 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 
 ## Windows
 
+### Backend Mapping
+
+| Chromium Command Line Switches | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- |
+| w/o --use-dml | MKLDNN | clDNN |  |
+
 ### Steps
 1. Unzip the Chromium binary chrome-win32.zip for Windows
 2. Open cmd.exe and go to Chrome-bin folder
