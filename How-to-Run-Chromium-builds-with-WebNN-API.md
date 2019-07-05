@@ -11,17 +11,18 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 # How to Run
 
 ## Windows
-1. Unzip the Chromium binary chrome-win32.zip you got for Windows
+1. Unzip the Chromium binary chrome-win32.zip for Windows
 2. Open cmd.exe and go to the Chrome-bin folder
 3. Run Chromium: 
 
    `.\chrome.exe`
 
-4. Visit https://intel.github.io/webml-polyfill/examples/
-5. Select one example(e.g. Image Classification)
-6. Select one WebNN backend in _Backend_ field(e.g. SUSTAINED_SPEED, it means clDNN backend), and then select one model(e.g. MobileNet v1)
+4. Visit https://intel.github.io/webml-polyfill/examples/ and select examples you want to try (e.g. Image Classification)
+5. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means clDNN backend), and then select `Model` (e.g. MobileNet v1)
 
 ## Linux
+### Build Prerequisites
+### Steps
 1. Install the Chromium binary chromium-browser-unstable_xx.x.xxxx.x-x_amd64.deb for Linux Ubuntu:
 
    `sudo dpkg -i chromium-browser-unstable_xx.x.xxxx.x-x_amd64.deb`
@@ -30,9 +31,8 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 
    `/usr/bin/chromium-browser-unstable --no-sandbox`
 
-3. Visit https://intel.github.io/webml-polyfill/examples/
-4. Select one example(e.g. Image Classification)
-5. Select one WebNN backend in _Backend_ field(e.g. SUSTAINED_SPEED, it means clDNN backend), and then select one model(e.g. MobileNet v1)
+3. Visit https://intel.github.io/webml-polyfill/examples/ and select examples you want to try (e.g. Image Classification)
+4. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means clDNN backend), and then select `Model` (e.g. MobileNet v1)
 
 ## macOS
 1. Unzip the chromium binary chromium-mac.zip you got for macOS
@@ -40,15 +40,14 @@ Before running with WebNN binaries, please note that the [Chromium Command Line 
 
     `./Chromium.app/Contents/MacOS/Chromium`
 
-3. Visit https://intel.github.io/webml-polyfill/examples/
-4. Select one example(e.g. Image Classification)
-5. Select one WebNN backend in _Backend_ field(e.g. SUSTAINED_SPEED, it means MPS backend), and then select one model(e.g. MobileNet v1)
+3. Visit https://intel.github.io/webml-polyfill/examples/ and select examples you want to try (e.g. Image Classification)
+4. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means MPS backend), and then select `Model` (e.g. MobileNet v1)
 
 ## Android
 1. Install the chromium binary ChromePublic.apk you got for Android:
 
    `adb install ChromePublic.apk`
 
-2. Open Chromium app, and visit https://intel.github.io/webml-polyfill/examples/
-3. Select one example(e.g. Image Classification)
-4. Select one WebNN backend in _Backend_ field(e.g. SUSTAINED_SPEED, it means NNAPI backend), and then select one model(e.g. MobileNet v1) 
+2. Open Chromium app
+3. Visit https://intel.github.io/webml-polyfill/examples/ and select examples you want to try (e.g. Image Classification)
+4. Select WebNN backend in `Backend` field (e.g. `SUSTAINED_SPEED`, it means NNAPI backend), and then select `Model` (e.g. MobileNet v1)
