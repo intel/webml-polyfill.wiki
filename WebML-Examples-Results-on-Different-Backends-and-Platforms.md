@@ -1,5 +1,5 @@
-* **WebML-Polyfill Commit**: [61fd8d2](https://github.com/intel/webml-polyfill/commit/61fd8d2c203782502cb0d29f83048ec4c3c75d66)
-* **Chromium Nightly Build**: [77b2865](https://github.com/otcshare/chromium-src/commit/77b2865852acfe3cf345da6e97792ef58a5a4a49)
+* **WebML-Polyfill Commit**: [853b5e3](https://github.com/intel/webml-polyfill/commit/853b5e38db1168f4d9fa35b1a99f118613831575)
+* **Chromium Nightly Build**: [79fdab0](https://github.com/otcshare/chromium-src/commit/79fdab0519c13fb5539e41cec577e4170571cf91)
 * **Test Devices:**
 
 
