@@ -178,9 +178,9 @@ MobileNet v2(TFLite) | Yes | [#368](https://github.com/intel/webml-polyfill/issu
 MobileNet v2 Quant(TFLite) | [#717](https://github.com/intel/webml-polyfill/issues/717)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
 SqueezeNet(TFLite) | Yes | Yes | Yes | Yes | Yes
 Inception v3(TFLite) | Yes | Yes | Yes | Yes | Yes
-Inception v3 Quant(TFLite) | [#717](https://github.com/intel/webml-polyfill/issues/717)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
+Inception v3 Quant(TFLite) | [#717](https://github.com/intel/webml-polyfill/issues/717)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
 Inception v4(TFLite) | Yes | Yes | Yes | Yes | Yes
-Inception v4 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
+Inception v4 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
 Inception Resnet v2(TFLite) | Yes | Yes | Yes | Yes | Yes
 MobileNet v2(ONNX) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
 SqueezeNet(ONNX) | Yes | Yes | Yes | Yes | Yes
@@ -195,6 +195,9 @@ ResNet50 v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes
 DenseNet 121(OpenVINO) | [#471](https://github.com/intel/webml-polyfill/issues/471) | [#497](https://github.com/intel/webml-polyfill/issues/497) | [#255](https://github.com/intel/mkl-dnn/issues/255) | Yes | Yes
 Inception v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes
 Inception v4(OpenVINO) | Yes | Yes | Yes | Yes | Yes
+
+
+
 
 Person/Object   Detection | MPS | BNNS | MKLDNN | WASM | WebGL
 -- | -- | -- | -- | -- | --
