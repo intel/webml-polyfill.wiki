@@ -260,9 +260,9 @@ SRGAN 128x4 | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#638
 
 Emotion   Analysis | MPS | BNNS | MKLDNN | WASM | WebGL
 -- | -- | -- | -- | -- | --
-SSD MobileNet v1(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#640](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
-SSD MobileNet   v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#640](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
-SSDLite   MobileNet v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#640](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
+SSD MobileNet v1(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
+SSD MobileNet   v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
+SSDLite   MobileNet v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
 Tiny Yolo   v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#255](https://github.com/intel/mkl-dnn/issues/255) | Yes | Yes
 
 
