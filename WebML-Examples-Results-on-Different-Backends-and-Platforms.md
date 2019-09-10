@@ -1,3 +1,4 @@
+# Test Environments
 * **WebML-Polyfill Commit**: [be22a84](https://github.com/intel/webml-polyfill/commit/be22a84b1e8ca29166e73b6440fd8148f539d1e3)
 * **Chromium Nightly Build**: [9642fde](https://github.com/otcshare/chromium-src/commit/9642fde22dc00494e8dbb41f36a04d3b66fecd96)
 * **Test Devices:**
@@ -366,7 +367,7 @@ KWS CNN(TFLite) | Yes | Yes | Yes
 
 
 
-**Notes:**
+**Notes for Android:**
 * [1]: The large size model may not work on Android WASM due to [#441](https://github.com/intel/webml-polyfill/issues/441), restarting the browser or rebooting the device may resolve this issue. 
 * [2]: Android NNAPI only supports PoseNet without atrous.
 
