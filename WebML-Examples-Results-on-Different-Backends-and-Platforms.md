@@ -10,6 +10,12 @@ Linux Ubuntu   16.04 | Dell XPS 13 | Intel i7-8550U | Intel UHD Graphics   620 |
 macOS 10.14.5 | MacBook Pro | Intel i5-8259U | Intel Iris Plus   Graphics 655 | 16GB
 Android 9 | Google Pixel 3 | Qualcomm Snapdragon   845 | Qualcomm Adreno 630 | 4GB
 
+# Example Results:
+* [Windows](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#windows)
+* [Linux](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#linux)
+* [macOS](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#macos)
+* [Android](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#android)
+
 ## Windows:
 
 
