@@ -6,7 +6,7 @@
 
 Platform | Device Name | CPU | GPU | Memory
 -- | -- | -- | -- | --
-Windows 10 | Dell XPS 13 | Intel i5-8250U | Intel UHD Graphics   620(Driver: 26.20.100.6952) | 8GB
+Windows 10 | Dell XPS 13 | Intel i5-8250U | Intel UHD Graphics   620(Driver: 26.20.100.6999) | 8GB
 Linux Ubuntu   16.04 | Dell XPS 13 | Intel i7-8550U | Intel UHD Graphics   620 | 16GB
 macOS 10.14.5 | MacBook Pro | Intel i5-8259U | Intel Iris Plus   Graphics 655 | 16GB
 Android 9 | Google Pixel 3 | Qualcomm Snapdragon   845 | Qualcomm Adreno 630 | 4GB
