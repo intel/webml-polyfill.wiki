@@ -224,9 +224,9 @@ Inception v4(OpenVINO) | Yes | Yes | Yes | Yes | Yes
 Person/Object   Detection | MPS | BNNS | MKLDNN | WASM | WebGL
 -- | -- | -- | -- | -- | --
 SSD   MobileNet v1(TFLite) | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | Yes | Yes | Yes
-SSD MobileNet v1 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
+SSD MobileNet v1 Quant(TFLite) | [#997](https://github.com/intel/webml-polyfill/issues/997) | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
 SSD MobileNet v2(TFLite) | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | Yes | Yes | Yes
-SSD MobileNet v2 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
+SSD MobileNet v2 Quant(TFLite) | [#997](https://github.com/intel/webml-polyfill/issues/997) | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
 SSDLite MobileNet v2(TFLite) | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | Yes | Yes | Yes
 Tiny Yolo v2 COCO(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#255](https://github.com/intel/mkl-dnn/issues/255) | Yes | Yes
 Tiny Yolo v2 VOC(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#255](https://github.com/intel/mkl-dnn/issues/255) | Yes | Yes
