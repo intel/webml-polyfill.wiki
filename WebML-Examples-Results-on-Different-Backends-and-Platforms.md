@@ -123,7 +123,7 @@ SqueezeNet(ONNX) | Yes | Yes | Yes | Yes | Yes | Yes
 ResNet50 v1(ONNX) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
 ResNet50 v2(ONNX) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
 Inception v2(ONNX) | Yes | [#255](https://github.com/intel/mkl-dnn/issues/255) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-DenseNet(ONNX) | Yes | [#255](https://github.com/intel/mkl-dnn/issues/255) | [#726](https://github.com/intel/webml-polyfill/issues/726) | [#726](https://github.com/intel/webml-polyfill/issues/726) | Yes | Yes
+DenseNet(ONNX) | Yes | [#255](https://github.com/intel/mkl-dnn/issues/255) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
 SqueezeNet(OpenVINO) | Yes | [#866](https://github.com/intel/webml-polyfill/issues/866) | Yes | Yes | Yes | Yes
 MobileNet v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes
 MobileNet v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes
