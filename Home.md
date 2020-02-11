@@ -11,7 +11,7 @@
 
 ## Test
 * [WebML Examples Results on Different Backends and Platforms](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms)
-* [Run MKLDNN on macOS](https://github.com/intel/webml-polyfill/wiki/Run-MKLDNN-on-MacOS)
+* [Run DNNL on macOS](https://github.com/intel/webml-polyfill/wiki/Run-DNNL-on-macOS )
 
 ## Tools
 * [Debug: Iterating Layer Outputs API](https://github.com/intel/webml-polyfill/pull/524)
