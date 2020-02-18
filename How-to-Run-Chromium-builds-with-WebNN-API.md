@@ -16,7 +16,7 @@ The [Chromium Command Line](https://github.com/intel/webml-polyfill/wiki/Propose
 
 | Chromium Command Line| FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
-| w/o --use-dml | MKLDNN | clDNN |  |
+| w/o --use-dml | DNNL| clDNN |  |
 
 ### Prerequisites
 Install and update graphic driver (Intel Graphic Driver)
@@ -26,7 +26,7 @@ Install and update graphic driver (Intel Graphic Driver)
 2. Open cmd.exe and go to Chrome-bin folder
 3. Run Chromium: 
 
-   `.\chrome.exe`
+   `.\chrome.exe --no-sandbox`
 
 4. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples (e.g. Image Classification)
 5. Select `Backend` (e.g. `SUSTAINED_SPEED` == clDNN backend), and then select `Model` (e.g. MobileNet v1)
@@ -43,7 +43,7 @@ Install [ Windows Insider Preview](https://insider.windows.com/en-us/)
 ### Steps
 Run Chromium:  
 
-   `.\chrome.exe --use-dml`
+   `.\chrome.exe --no-sandbox --use-dml`
 
 and select `SUSTAINED_SPEED` backend
 
@@ -51,7 +51,7 @@ and select `SUSTAINED_SPEED` backend
 ### Backend Mapping
 | Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
-| w/o --use-inference-engine | MKLDNN | clDNN |  |
+| w/o --use-inference-engine | DNNL| clDNN |  |
 
 ### Prerequisites
    Please follow the [steps of OpenVINO](https://github.com/intel/webml-polyfill/wiki/Steps-of-installing-OpenVINO-for-chromium-ml-on-Linux) to install the dependencies and driver 
@@ -103,14 +103,12 @@ and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER`
 ### Backend Mapping
 | Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
-| --use-mkldnn | MKLDNN |  |  |
+| --use-dnnl| DNNL|  |  |
 
-### Prerequisites
-Please follow the [steps](https://github.com/intel/webml-polyfill/wiki/Run-MKLDNN-on-MacOS) to add the environment variable
 ### Steps
 Run Chromium:
 
-`./Chromium.app/Contents/MacOS/Chromium --use-mkldnn`
+`./Chromium.app/Contents/MacOS/Chromium --no-sandbox --use-dnnl`
 
 and select `FAST_SINGLE_ANSWER` backend
 
