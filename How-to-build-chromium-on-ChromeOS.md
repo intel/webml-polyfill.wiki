@@ -7,6 +7,7 @@
 Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are some instructions for other distros below, but they are mostly unsupported.
 
 ## [Google API key](https://www.chromium.org/developers/how-tos/api-keys) required
+Google API key will be needed to configure on below Step 7. 
 
 # Step-by-step guide
 ## 1. Install depot_tools
@@ -65,29 +66,34 @@ To update an existing checkout, you can run:
 ## 6. Enter the Simple Chrome environment
 `/path/to/webnn $ cros chrome-sdk --board=amd64-generic --nogoma`
 
-## 7. Run following gn command to config Google API key in args.gn file
+## 7. Configure Google API key
+* Run gn command:\
 `/path/to/webnn/src $ gn args out_amd64-generic/Release/`
- 
+
+* Configure Google API key in args.gn file:\ 
 `google_api_key = "<google_api_key>"`\
 `google_default_client_id = "<client_id>"`\
 `google_default_client_secret = "<client_secret>"`
 
 ## 8. Build Chromium
-Build Chromium (the “chrome” target) with Ninja using the command:\
+Build Chromium (the “chrome” target) with Ninja using command:\
 `(sdk) /path/to/webnn/src $ ninja -C out_amd64-generic/Release/ chrome`
 
-## 9. Deploy Chromium　to ChromeOS device which flashed ChromeOS test image
+## 9. Deploy Chromium to target ChromeOS device which was flashed with ChromeOS test image
 * Deploy chrome binaries:
 
 `(sdk) /path/to/webnn/src $ deploy_chrome --board=amd64-generic --build-dir=out_amd64-generic/Release --to=<ChromeOS_device_ip> --mount --noremove-rootfs-verification`
 
-* Copy these following libraries under out_amd64-generic/Release folder from build device
+* Copy these following libraries under out_amd64-generic/Release folder from build device\
+`libinference_engine.so` # Use for Inference Engine backend\
+`libiomp5.so` # Use for MKLDNN and DNNL backend\
+`libMKLDNNPlugin.so` # Use for MKLDNN backend\
+`libdnnl.so` # Use for DNNL backend\
+to /opt/google/chrome folder of target ChromeOS device 
 
-`libinference_engine.so`\
-`libiomp5.so`\
-`libMKLDNNPlugin.so`\
-`libdnnl.so`\
-to /opt/google/chrome folder of ChromeOS device 
+* Create /etc/chrome_dev.conf file on target ChromeOS device, add following contents:\
+`--no-sandbox`\
+`--use-inference-engine`
 
 ## 10. Run Chromium
 Click Chromium App to run it
