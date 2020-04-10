@@ -1,10 +1,12 @@
 # requirements
-## System requirements
+## System requirements for build device
 * A 64-bit Intel machine with at least 8GB of RAM. More than 16GB is highly recommended.
 * At least 100GB of free disk space.
 * You must have Git and Python v2 installed already.
 
 Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are some instructions for other distros below, but they are mostly unsupported.
+
+## ChromeOS device (Model Eve)
 
 # Step-by-step guide
 ## 1. Install depot_tools
@@ -77,7 +79,9 @@ To update an existing checkout, you can run:
 Build Chromium (the “chrome” target) with Ninja using command:\
 `(sdk) /path/to/webnn/src $ ninja -C out_amd64-generic/Release/ chrome`
 
-## 9. Deploy Chromium to target ChromeOS device which was flashed with ChromeOS test image
+## 9. Deploy Chromium to target ChromeOS device
+* Flashed ChromeOS test Eve image on target ChromeOS device following [this guide](https://chromium.googlesource.com/chromiumos/docs/+/master/developer_guide.md#Installing-Chromium-OS-on-your-Device)
+
 * Deploy chrome binaries:
 
 `(sdk) /path/to/webnn/src $ deploy_chrome --board=amd64-generic --build-dir=out_amd64-generic/Release --to=<ChromeOS_device_ip> --mount --noremove-rootfs-verification`
