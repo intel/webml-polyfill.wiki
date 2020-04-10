@@ -6,9 +6,6 @@
 
 Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are some instructions for other distros below, but they are mostly unsupported.
 
-## [Google API key](https://www.chromium.org/developers/how-tos/api-keys) required
-Google API key will be needed to configure on below Step 7. 
-
 # Step-by-step guide
 ## 1. Install depot_tools
 * Clone the _depot_tools_ repository:  
@@ -67,6 +64,7 @@ To update an existing checkout, you can run:
 `/path/to/webnn $ cros chrome-sdk --board=amd64-generic --nogoma`
 
 ## 7. Configure Google API key
+* Apply for [Google API key](https://www.chromium.org/developers/how-tos/api-keys)
 * Run gn command:\
 `/path/to/webnn/src $ gn args out_amd64-generic/Release/`
 
@@ -85,10 +83,10 @@ Build Chromium (the “chrome” target) with Ninja using command:\
 `(sdk) /path/to/webnn/src $ deploy_chrome --board=amd64-generic --build-dir=out_amd64-generic/Release --to=<ChromeOS_device_ip> --mount --noremove-rootfs-verification`
 
 * Copy these following libraries under out_amd64-generic/Release folder from build device\
-`libinference_engine.so` # Use for Inference Engine backend\
-`libiomp5.so` # Use for MKLDNN and DNNL backend\
-`libMKLDNNPlugin.so` # Use for MKLDNN backend\
-`libdnnl.so` # Use for DNNL backend\
+`libinference_engine.so # Use for Inference Engine backend`\
+`libiomp5.so # Use for MKLDNN and DNNL backend`\
+`libMKLDNNPlugin.so # Use for MKLDNN backend`\
+`libdnnl.so # Use for DNNL backend`\
 to /opt/google/chrome folder of target ChromeOS device 
 
 * Create /etc/chrome_dev.conf file on target ChromeOS device, add following contents:\
