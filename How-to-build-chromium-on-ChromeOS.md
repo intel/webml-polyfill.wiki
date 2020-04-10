@@ -68,7 +68,7 @@ To update an existing checkout, you can run:
 * Run gn command:\
 `/path/to/webnn/src $ gn args out_amd64-generic/Release/`
 
-* Configure Google API key in args.gn file:\ 
+* Configure Google API key in args.gn file:\
 `google_api_key = "<google_api_key>"`\
 `google_default_client_id = "<client_id>"`\
 `google_default_client_secret = "<client_secret>"`
