@@ -82,8 +82,7 @@ Build Chromium (the “chrome” target) with Ninja using command:\
 ## 9. Deploy Chromium to target ChromeOS device
 * Flashed ChromeOS test Eve image on target ChromeOS device following [this guide](https://chromium.googlesource.com/chromiumos/docs/+/master/developer_guide.md#Installing-Chromium-OS-on-your-Device)
 
-* Deploy chrome binaries:
-
+* Deploy chrome binaries:\
 `(sdk) /path/to/webnn/src $ deploy_chrome --board=amd64-generic --build-dir=out_amd64-generic/Release --to=<ChromeOS_device_ip> --mount --noremove-rootfs-verification`
 
 * Copy these following libraries under out_amd64-generic/Release folder from build device\
