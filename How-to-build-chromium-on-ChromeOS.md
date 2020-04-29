@@ -55,7 +55,7 @@ Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are som
 
 ## 4. Install additional build dependencies
 Once you have checked out the code, and assuming you're using Ubuntu, run build/install-build-deps.sh  
-`$ cd src && ./build/install-build-deps.sh`
+`$ mv chromium-src ./src && cd src && ./build/install-build-deps.sh`
   > You may need to adjust the build dependencies for other distros. There are some [notes](https://chromium.googlesource.com/chromium/src/+/master/docs/linux_build_instructions.md#notes) at the end of this document, but we make no guarantees for their accuracy.
 
 ## 5. Update your checkout and run the hooks
