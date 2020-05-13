@@ -23,13 +23,16 @@ Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are som
 * Clone the chromium-src repository:  
 `$ git clone https://github.com/otcshare/chromium-src.git`
 
+* Rename the chromium-src to src:  
+`$ mv chromium-src src`
+
 * Create .gclient file and edit the file to contain the following arguments:  
 `$ vim .gclient`  
 `solutions = [`  
 `  {`  
 `    "url": "http://github.com/otcshare/chromium-src.git@webml",`  
 `    "managed": False,`  
-`    "name": "chromium-src",`  
+`    "name": "src",`  
 `    "deps_file": ".DEPS.git",`  
 `    "custom_deps": {},`  
 `  },`  
