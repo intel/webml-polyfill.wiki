@@ -13,14 +13,49 @@ Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adren
 
 # Example Results:
 * [Windows](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#windows)
+  * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#image---classification)
+  * [Person/Object Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#personobject---detection)
+  * [Semantic Segmentation](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#semantic---segmentation)
+  * [Skeleton Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#skeleton---detection)
+  * [Face Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#face---recognition)
+  * [Facial Landmark Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#facial---landmark-detection)
+  * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#super---resolution)
+  * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#emotion---analysis)
+  * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#speech---commands)
 * [Linux](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#linux)
+  * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#image---classification-1)
+  * [Person/Object Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#personobject---detection-1)
+  * [Semantic Segmentation](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#semantic---segmentation-1)
+  * [Skeleton Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#skeleton---detection-1)
+  * [Face Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#face---recognition-1)
+  * [Facial Landmark Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#facial---landmark-detection-1)
+  * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#super---resolution-1)
+  * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#emotion---analysis-1)
+  * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#speech---commands-1)
 * [macOS](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#macos)
+  * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#image---classification-2)
+  * [Person/Object Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#personobject---detection-2)
+  * [Semantic Segmentation](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#semantic---segmentation-2)
+  * [Skeleton Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#skeleton---detection-2)
+  * [Face Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#face---recognition-2)
+  * [Facial Landmark Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#facial---landmark-detection-2)
+  * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#super---resolution-2)
+  * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#emotion---analysis-2)
+  * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#speech---commands-2)
 * [Android](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#android)
-
+  * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#image---classification-3)
+  * [Person/Object Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#personobject---detection-3)
+  * [Semantic Segmentation](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#semantic---segmentation-3)
+  * [Skeleton Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#skeleton---detection-3)
+  * [Face Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#face---recognition-3)
+  * [Facial Landmark Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#facial---landmark-detection-3)
+  * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#super---resolution-3)
+  * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#emotion---analysis-3)
+  * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#speech---commands-3)
 ## Windows:
 
-### Image   Classification
-Image   Classification | clDNN | DNNL | DirectML | WASM | WebGL
+### Image Classification
+Image Classification | clDNN | DNNL | DirectML | WASM | WebGL
 -- | -- | -- | -- | -- | --
 MobileNet   v1(TFLite) | Yes | Yes | Yes | Yes | Yes
 MobileNet v1 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
