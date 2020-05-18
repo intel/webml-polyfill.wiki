@@ -54,7 +54,7 @@ Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adren
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands-3)
 ## Windows:
 
-### Image Classification
+### Image   Classification
 Image Classification | clDNN | DNNL | DirectML | WASM | WebGL
 -- | -- | -- | -- | -- | --
 MobileNet   v1(TFLite) | Yes | Yes | Yes | Yes | Yes
