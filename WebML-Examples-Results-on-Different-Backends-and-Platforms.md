@@ -13,7 +13,7 @@ Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adren
 
 # Example Results:
 * [Windows](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#windows)
-  * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#image-classification)
+  * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#image---classification)
   * [Person/Object Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#personobject---detection)
   * [Semantic Segmentation](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#semantic---segmentation)
   * [Skeleton Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#skeleton---detection)
