@@ -26,7 +26,7 @@ Install and update graphic driver (Intel Graphic Driver) for clDNN
 2. Open cmd.exe and go to Chrome-bin folder
 3. Run Chromium: 
 
-   `.\chrome.exe --no-sandbox`
+   `chrome.exe --no-sandbox`
 
 4. Visit [webml-polyfill/examples](https://intel.github.io/webml-polyfill/examples/) and select examples (e.g. Image Classification)
 5. Select `Backend` (e.g. `SUSTAINED_SPEED` == clDNN backend), and then select `Model` (e.g. MobileNet v1)
@@ -43,9 +43,23 @@ Install [ Windows Insider Preview](https://insider.windows.com/en-us/)
 ### Steps
 Run Chromium:  
 
-   `.\chrome.exe --no-sandbox --use-dml`
+   `chrome.exe --no-sandbox --use-dml`
 
 and select `SUSTAINED_SPEED` backend
+
+## Windows with Inference Engine backends
+### Backend Mapping
+| Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | ULTRA_LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- |
+| --use-inference-engine | IE-MKLDNN | IE-clDNN |  IE-GNA |
+
+
+### Steps
+Run Chromium: 
+
+   `chrome.exe --no-sandbox --use-inference-engine`
+
+and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER` or `ULTRA_LOW_POWER`
 
 ## Linux
 ### Backend Mapping
@@ -71,9 +85,9 @@ and select `SUSTAINED_SPEED` backend
 
 ## Linux with Inference Engine backends
 ### Backend Mapping
-| Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
-| ------------------------------ | ------------- | ------------- | ------------- |
-| --use-inference-engine | IE-MKLDNN | IE-clDNN |  |
+| Chromium Command Line | FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER | ULTRA_LOW_POWER |
+| ------------------------------ | ------------- | ------------- | ------------- | ------------- |
+| --use-inference-engine | IE-MKLDNN | IE-clDNN |  IE-MYRIAD | IE-GNA |
 
 ### Prerequisites
    Please follow the [steps of OpenVINO](https://github.com/intel/webml-polyfill/wiki/Steps-of-installing-OpenVINO-for-chromium-ml-on-Linux) to install the dependencies and driver 
@@ -83,7 +97,9 @@ Run Chromium:
 
    `/usr/bin/chromium-browser-unstable --no-sandbox --use-inference-engine`
 
-and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER`
+and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER` or `LOW_POWER` or `ULTRA_LOW_POWER`
+
+_Note: IE-MYRIAD needs Intel® Neural Compute Stick 2_
 
 ## macOS
 ### Backend Mapping
