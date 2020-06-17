@@ -21,4 +21,4 @@
 * [Onnx Model and Required Ops for Image Classification](https://github.com/intel/webml-polyfill/wiki/Onnx-Model-for-Image-Classification-and-the-Ops-They-Include)
 
 ## BKM
-* [How-to-Install-the-Graphics-Driver-for-OpenCL-on-Linux-to-Run-WebNN-clDNN-Backend](https://github.com/intel/webml-polyfill/wiki/How-to-Install-the-Graphics-Driver-for-OpenCL-on-Linux-to-Run-WebNN-clDNN-Backend) 
+* [How to Install the Graphics Driver for OpenCL on Linux to Run WebNN clDNN Backend](https://github.com/intel/webml-polyfill/wiki/How-to-Install-the-Graphics-Driver-for-OpenCL-on-Linux-to-Run-WebNN-clDNN-Backend) 
