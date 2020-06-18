@@ -22,6 +22,7 @@ Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adren
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands)
+  * [Speech Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#speech---recognition)
 * [Linux](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#linux)
   * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#image---classification-1)
   * [Person/Object Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#personobject---detection-1)
@@ -32,6 +33,7 @@ Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adren
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution-1)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis-1)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands-1)
+  * [Speech Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#speech---recognition-1)
 * [macOS](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#macos)
   * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#image---classification-2)
   * [Person/Object Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#personobject---detection-2)
@@ -42,6 +44,7 @@ Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adren
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution-2)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis-2)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands-2)
+  * [Speech Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms/_edit#speech---recognition-2)
 * [Android](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#android)
   * [Image Classification](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#image---classification-3)
   * [Person/Object Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#personobject---detection-3)
@@ -52,6 +55,9 @@ Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adren
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution-3)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis-3)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands-3)
+
+
+
 ## Windows:
 
 ### Image   Classification
