@@ -1,15 +1,18 @@
-# Test Environments
-* **WebML-Polyfill Commit**: [ccb6193](https://github.com/intel/webml-polyfill/commit/ccb61935a2c09b247decd1f152f99da00e8dae02)
-* **Chromium Nightly Build**: [ee68e8f (79.0.3917.0)](https://github.com/otcshare/chromium-src/commit/ee68e8fe0c3bd0a6196018954a3c3fb17a384917)
+
 * **Test Devices:**
 
 
 Platform | Device Name | CPU | GPU | Memory
 -- | -- | -- | -- | --
-Windows 10 | Dell XPS 13 | Intel i5-8250U | Intel UHD Graphics   620(Driver: 26.20.100.7107) | 8GB
+Windows   10(2004.19635.1) | Dell XPS 13 | Intel i5-8250U | Intel UHD Graphics   620(Driver: 27.20.100.7988) | 8GB
 Linux Ubuntu   16.04 | Dell XPS 13 | Intel i7-8550U | Intel UHD Graphics   620 | 16GB
-macOS 10.14.5 | MacBook Pro | Intel i5-8259U | Intel Iris Plus   Graphics 655 | 16GB
-Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adreno 640 | 12GB
+macOS 10.15.4 | MacBook Pro | Intel i5-8259U | Intel Iris Plus   Graphics 655 | 16GB
+Android 9 | Samsung Galaxy Note   10+ | SDM 855 Octa-Core   SDR8150 | Qualcomm Adreno 640 | 12GB
+
+# Test Environments
+* **WebML-Polyfill Commit**: [58db335](https://github.com/intel/webml-polyfill/commit/58db335267a9c1232efee0282e01cc4f11f614d7)
+* **Chromium Nightly Build**: [74a844d (79.0.3917.0)](https://github.com/otcshare/chromium-src/commit/74a844d6756e53fb5d13cc119aa882a4b0ad5bc6)
+
 
 # Example Results:
 * [Windows](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#windows)
@@ -55,303 +58,416 @@ Android 9 | Samsung Galaxy Note 10+ | SDM 855 Octa-Core SDR8150 | Qualcomm Adren
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution-3)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis-3)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands-3)
-
-
-
 ## Windows:
 
 ### Image   Classification
-Image Classification | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-MobileNet   v1(TFLite) | Yes | Yes | Yes | Yes | Yes
-MobileNet v1 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes
-MobileNet v2 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-SqueezeNet(TFLite) | Yes | Yes | Yes | Yes | Yes
-Inception v3(TFLite) | Yes | Yes | Yes | Yes | Yes
-Inception v3 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-Inception v4(TFLite) | Yes | Yes | Yes | Yes | Yes
-Inception v4 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-Inception Resnet v2(TFLite) | Yes | Yes | Yes | Yes | Yes
-SqueezeNet(ONNX) | Yes | Yes | Yes | Yes | Yes
-MobileNet v2(ONNX) | Yes | Yes | Yes | Yes | Yes
-ResNet50 v1(ONNX) | Yes | Yes | Yes | Yes | Yes
-ResNet50 v2(ONNX) | Yes | Yes | Yes | Yes | Yes
-Inception v2(ONNX) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes | Yes
-DenseNet 121(ONNX) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#841](https://github.com/intel/webml-polyfill/issues/841) | Yes | Yes
-SqueezeNet(OpenVINO) | Yes | [#866](https://github.com/intel/webml-polyfill/issues/866) | [#841](https://github.com/intel/webml-polyfill/issues/841) | Yes | Yes
-MobileNet v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes
-MobileNet v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes
-ResNet50 v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes
-DenseNet 121(OpenVINO) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#841](https://github.com/intel/webml-polyfill/issues/841) | Yes | Yes
-Inception v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes
-Inception v4(OpenVINO) | Yes | Yes | Yes | Yes | Yes
+
+
+Image   Classification | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN
+-- | -- | -- | -- | -- | -- | -- | --
+MobileNet   v1(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+MobileNet v1 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74)
+MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+MobileNet v2 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74)
+SqueezeNet(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Inception v3(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Inception v3 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74)
+Inception v4(TFLite) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes
+Inception v4 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74)
+Inception Resnet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes
+SqueezeNet(ONNX) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+MobileNet v2(ONNX) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+ResNet50 v1(ONNX) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes
+ResNet50 v2(ONNX) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes
+Inception v2(ONNX) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+DenseNet 121(ONNX) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#841](https://github.com/intel/webml-polyfill/issues/841) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+SqueezeNet(OpenVINO) | Yes | Yes | Yes | [#866](https://github.com/intel/webml-polyfill/issues/866) | [#841](https://github.com/intel/webml-polyfill/issues/841) | Yes | Yes
+MobileNet v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+MobileNet v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+ResNet50 v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes
+DenseNet 121(OpenVINO) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#841](https://github.com/intel/webml-polyfill/issues/841) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+Inception v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes
+Inception v4(OpenVINO) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes
+
 
 ### Person/Object   Detection
-Person/Object   Detection | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-SSD   MobileNet v1(TFLite) | Yes | Yes | Yes | Yes | Yes
-SSD MobileNet v1 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-SSD MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes
-SSD MobileNet v2 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-SSDLite MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes
-Tiny Yolo v2 COCO(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | Yes | Yes
-Tiny Yolo v2 VOC(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | Yes | Yes
+
+Person/Object   Detection | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN
+-- | -- | -- | -- | -- | -- | -- | --
+SSD   MobileNet v1(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+SSD MobileNet v1 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74)
+SSD MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+SSD MobileNet v2 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74)
+SSDLite MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Tiny Yolo v2 COCO(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+Tiny Yolo v2 VOC(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+
+
 
 ### Semantic   Segmentation
-Semantic   Segmentation | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-DeepLab  224 | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes | Yes
-DeepLab  224 Atrous | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes | Yes
-DeepLab  257 | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | Yes | Yes
-DeepLab  257 Atrous | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | Yes | Yes
-DeepLab  321 | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | Yes | Yes
-DeepLab  321 Atrous | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | Yes | Yes
-DeepLab  513 | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | Yes | Yes
-DeepLab  513 Atrous | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | Yes | Yes
+
+
+Semantic   Segmentation | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN
+-- | -- | -- | -- | -- | -- | -- | --
+DeepLab  224(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  224   Atrous(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  257(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  257   Atrous(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  321(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  321   Atrous(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  513(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  513   Atrous(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  224   Atrous(OpenVINO) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  257   Atrous(OpenVINO) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  321   Atrous(OpenVINO) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+DeepLab  513   Atrous(OpenVINO) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#837](https://github.com/intel/webml-polyfill/issues/837) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704)
+
+
+
 
 ### Skeleton   Detection
-Skeleton   Detection | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-PoseNet | Yes | Yes | Yes | Yes | Yes
+
+Skeleton   Detection | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN
+-- | -- | -- | -- | -- | -- | -- | --
+PoseNet | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+
+
+
 
 ### Face   Recognition
-Face   Recognition | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-SSD   MobileNet v1 Face(TFLite) + FaceNet(OpenVINO) | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#843](https://github.com/intel/webml-polyfill/issues/843) | Yes | Yes
-SSD   MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#843](https://github.com/intel/webml-polyfill/issues/843) | Yes | Yes
-SSDLite   MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#843](https://github.com/intel/webml-polyfill/issues/843) | Yes | Yes
-Tiny   Yolo v2 Face(TFLite) + FaceNet(OpenVINO) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | Yes | Yes
-SSD   MobileNet v1 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes | Yes
-SSD   MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes | Yes
-SSDLite   MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes | Yes
-Tiny   Yolo v2 Face(TFLite) + Face Reidentification(OpenVINO) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | Yes | Yes
+
+Face   Recognition | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN
+-- | -- | -- | -- | -- | -- | -- | --
+SSD   MobileNet v1 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#843](https://github.com/intel/webml-polyfill/issues/843) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+SSD MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#843](https://github.com/intel/webml-polyfill/issues/843) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+SSDLite MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#843](https://github.com/intel/webml-polyfill/issues/843) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+Tiny Yolo v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+SSD MobileNet v1 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+SSD MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+SSDLite MobileNet v2 Face(TFLite) + Face   Reidentification(OpenVINO) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+Tiny Yolo v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+
+
+
 
 ### Facial   Landmark Detection
-Facial   Landmark Detection | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-SSD MobileNet v1(TFLite) | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | Yes | Yes | Yes
-SSD MobileNet   v2(TFLite) | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | Yes | Yes | Yes
-SSDLite   MobileNet v2(TFLite) | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | Yes | Yes | Yes
-Tiny Yolo   v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | Yes | Yes
+
+Facial   Landmark Detection | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN
+-- | -- | -- | -- | -- | -- | -- | --
+SSD MobileNet v1(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727)
+SSD MobileNet   v2(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727)
+SSDLite   MobileNet v2(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727)
+Tiny Yolo   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+
+
+
 
 ### Super   Resolution
-Super   Resolution | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-SRGAN 96x4 | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#843](https://github.com/intel/webml-polyfill/issues/843) | Yes | Yes
-SRGAN 128x4 | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#843](https://github.com/intel/webml-polyfill/issues/843) | Yes | Yes
+
+Super   Resolution | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN
+-- | -- | -- | -- | -- | -- | -- | --
+SRGAN 96x4 | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#843](https://github.com/intel/webml-polyfill/issues/843) | [#782](https://github.com/intel/webml-polyfill/issues/782) | [#783](https://github.com/intel/webml-polyfill/issues/783)
+SRGAN 128x4 | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#843](https://github.com/intel/webml-polyfill/issues/843) | [#782](https://github.com/intel/webml-polyfill/issues/782) | [#783](https://github.com/intel/webml-polyfill/issues/783)
+
+
 
 
 ### Emotion   Analysis
-Emotion   Analysis | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-SSD MobileNet v1(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#835](https://github.com/intel/webml-polyfill/issues/835) | Yes | Yes
-SSD MobileNet   v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#835](https://github.com/intel/webml-polyfill/issues/835) | Yes | Yes
-SSDLite   MobileNet v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#835](https://github.com/intel/webml-polyfill/issues/835) | Yes | Yes
-Tiny Yolo   v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | Yes | Yes
+
+Emotion   Analysis | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN
+-- | -- | -- | -- | -- | -- | -- | --
+SSD MobileNet v1(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#835](https://github.com/intel/webml-polyfill/issues/835) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736)
+SSD MobileNet   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#835](https://github.com/intel/webml-polyfill/issues/835) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736)
+SSDLite   MobileNet v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#835](https://github.com/intel/webml-polyfill/issues/835) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736)
+Tiny Yolo   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
+
+
+
 
 ### Speech   Commands
-Speech   Commands | clDNN | DNNL | DirectML | WASM | WebGL
--- | -- | -- | -- | -- | --
-KWS CNN(TFLite) | [#936](https://github.com/intel/webml-polyfill/issues/936) | [#935](https://github.com/intel/webml-polyfill/issues/935) | Yes | Yes | Yes
+
+Speech   Commands | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN | IE-GNA
+-- | -- | -- | -- | -- | -- | -- | -- | --
+KWS CNN(TFLite) | Yes | Yes | [#936](https://github.com/intel/webml-polyfill/issues/936) | [#935](https://github.com/intel/webml-polyfill/issues/935) | Yes | [#1277](https://github.com/intel/webml-polyfill/issues/1277) | [#1277](https://github.com/intel/webml-polyfill/issues/1277) | N/A
+KWS DNN(OpenVINO) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | [#1266](https://github.com/intel/webml-polyfill/issues/1266)
+
+
+
+### Speech   Recognition
+
+
+Speech   Recognition | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN | IE-GNA
+-- | -- | -- | -- | -- | -- | -- | -- | --
+wsj_dnn5b | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | [#1266](https://github.com/intel/webml-polyfill/issues/1266)
+
 
 ## Linux:
 
 ### Image   Classification
-Image   Classification | clDNN | DNNL | IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-MobileNet   v1(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes
-MobileNet v1 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes
-MobileNet v2 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-SqueezeNet(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes
-Inception v3(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes
-Inception v3 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-Inception v4(TFLite) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
-Inception v4 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-Inception Resnet v2(TFLite) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
-SqueezeNet(ONNX) | Yes | Yes | Yes | Yes | Yes | Yes
-MobileNet v2(ONNX) | Yes | Yes | Yes | Yes | Yes | Yes
-ResNet50 v1(ONNX) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
-ResNet50 v2(ONNX) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
-Inception v2(ONNX) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-DenseNet 121(ONNX) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#726](https://github.com/intel/webml-polyfill/issues/726) | [#726](https://github.com/intel/webml-polyfill/issues/726) | Yes | Yes
-SqueezeNet(OpenVINO) | Yes | [#866](https://github.com/intel/webml-polyfill/issues/866) | Yes | Yes | Yes | Yes
-MobileNet v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes
-MobileNet v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes
-ResNet50 v1(OpenVINO) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
-DenseNet 121(OpenVINO) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-Inception v2(OpenVINO) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes | Yes
-Inception v4(OpenVINO) | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#861](https://github.com/intel/webml-polyfill/issues/861) | Yes | Yes
+
+Image   Classification | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD
+-- | -- | -- | -- | -- | -- | -- | --
+MobileNet   v1(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+MobileNet v1 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#1269](https://github.com/intel/webml-polyfill/issues/1269)
+MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+MobileNet v2 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#1269](https://github.com/intel/webml-polyfill/issues/1269)
+SqueezeNet(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Inception v3(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Inception v3 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#1269](https://github.com/intel/webml-polyfill/issues/1269)
+Inception v4(TFLite) | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes
+Inception v4 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#1269](https://github.com/intel/webml-polyfill/issues/1269)
+Inception Resnet v2(TFLite) | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes
+SqueezeNet(ONNX) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+MobileNet v2(ONNX) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+ResNet50 v1(ONNX) | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes
+ResNet50 v2(ONNX) | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | [#1270](https://github.com/intel/webml-polyfill/issues/1270)
+Inception v2(ONNX) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+DenseNet 121(ONNX) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+SqueezeNet(OpenVINO) | Yes | Yes | Yes | [#866](https://github.com/intel/webml-polyfill/issues/866) | Yes | Yes | Yes
+MobileNet v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+MobileNet v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+ResNet50 v1(OpenVINO) | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes
+DenseNet 121(OpenVINO) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+Inception v2(OpenVINO) | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes
+Inception v4(OpenVINO) | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes
+
 
 
 ### Person/Object   Detection
-Person/Object   Detection | clDNN | DNNL| IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-SSD   MobileNet v1(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes
-SSD MobileNet v1 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-SSD MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes
-SSD MobileNet v2 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-SSDLite MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes
-Tiny Yolo v2 COCO(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-Tiny Yolo v2 VOC(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
+
+Person/Object   Detection | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD
+-- | -- | -- | -- | -- | -- | -- | --
+SSD   MobileNet v1(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+SSD MobileNet v1 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#1269](https://github.com/intel/webml-polyfill/issues/1269)
+SSD MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+SSD MobileNet v2 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#851](https://github.com/intel/webml-polyfill/issues/851)     [#74](https://github.com/intel/webml-polyfill/issues/74) | [#1269](https://github.com/intel/webml-polyfill/issues/1269)
+SSDLite MobileNet v2(TFLite) | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Tiny Yolo v2 COCO(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+Tiny Yolo v2 VOC(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+
+
 
 ### Semantic   Segmentation
-Semantic   Segmentation | clDNN | DNNL | IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-DeepLab  224 | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | Yes | Yes
-DeepLab  224 Atrous | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | Yes | Yes
-DeepLab  257 | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | Yes | Yes
-DeepLab  257 Atrous | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | Yes | Yes
-DeepLab  321 | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | Yes | Yes
-DeepLab  321 Atrous | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | Yes | Yes
-DeepLab  513 | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | Yes | Yes
-DeepLab  513 Atrous | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | Yes | Yes
+
+Semantic   Segmentation | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD
+-- | -- | -- | -- | -- | -- | -- | --
+DeepLab  224(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  224   Atrous(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  257(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  257   Atrous(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  321(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  321   Atrous(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  513(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  513   Atrous(TFLite) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  224   Atrous(OpenVINO) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  257   Atrous(OpenVINO) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  321   Atrous(OpenVINO) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+DeepLab  513   Atrous(OpenVINO) | Yes | Yes | Yes | [#461](https://github.com/intel/webml-polyfill/issues/461) | [#754](https://github.com/intel/webml-polyfill/issues/754) | [#704](https://github.com/intel/webml-polyfill/issues/704) | [#1272](https://github.com/intel/webml-polyfill/issues/1272)
+
+
 
 ### Skeleton   Detection
-Skeleton   Detection | clDNN | DNNL | IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-PoseNet | Yes | Yes | Yes | Yes | Yes | Yes
+
+Skeleton   Detection | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD
+-- | -- | -- | -- | -- | -- | -- | --
+PoseNet | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+
+
 
 ### Face   Recognition
-Face   Recognition | clDNN | DNNL | IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-SSD   MobileNet v1 Face(TFLite) + FaceNet(OpenVINO) | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-SSD   MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-SSDLite   MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-Tiny   Yolo v2 Face(TFLite) + FaceNet(OpenVINO) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-SSD   MobileNet v1 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-SSD   MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-SSDLite   MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
-Tiny   Yolo v2 Face(TFLite) + Face Reidentification(OpenVINO) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
+
+Face   Recognition | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD
+-- | -- | -- | -- | -- | -- | -- | --
+SSD   MobileNet v1 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+SSD MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+SSDLite MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+Tiny Yolo v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+SSD MobileNet v1 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+SSD MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+SSDLite MobileNet v2 Face(TFLite) + Face   Reidentification(OpenVINO) | Yes | Yes | Yes | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+Tiny Yolo v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+
+
 
 ### Facial   Landmark Detection
-Facial   Landmark Detection | clDNN | DNNL | IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-SSD MobileNet v1(TFLite) | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727) | Yes | Yes
-SSD MobileNet   v2(TFLite) | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727) | Yes | Yes
-SSDLite   MobileNet v2(TFLite) | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727) | Yes | Yes
-Tiny Yolo   v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
+
+Facial   Landmark Detection | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD
+-- | -- | -- | -- | -- | -- | -- | --
+SSD MobileNet v1(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727) | [#1275](https://github.com/intel/webml-polyfill/issues/1275)
+SSD MobileNet   v2(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727) | [#1275](https://github.com/intel/webml-polyfill/issues/1275)
+SSDLite   MobileNet v2(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727) | [#1275](https://github.com/intel/webml-polyfill/issues/1275)
+Tiny Yolo   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
 
 
 ### Super   Resolution
-Super   Resolution | clDNN | DNNL | IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-SRGAN 96x4 | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#782](https://github.com/intel/webml-polyfill/issues/782) | [#783](https://github.com/intel/webml-polyfill/issues/783) | Yes | Yes
-SRGAN 128x4 | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#782](https://github.com/intel/webml-polyfill/issues/782) | [#783](https://github.com/intel/webml-polyfill/issues/783) | Yes | Yes
+
+Super   Resolution | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD
+-- | -- | -- | -- | -- | -- | -- | --
+SRGAN 96x4 | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#782](https://github.com/intel/webml-polyfill/issues/782) | [#783](https://github.com/intel/webml-polyfill/issues/783) | [#1273](https://github.com/intel/webml-polyfill/issues/1273)
+SRGAN 128x4 | Yes | Yes | [#639](https://github.com/intel/webml-polyfill/issues/639) | [#640](https://github.com/intel/webml-polyfill/issues/640) | [#782](https://github.com/intel/webml-polyfill/issues/782) | [#783](https://github.com/intel/webml-polyfill/issues/783) | [#1273](https://github.com/intel/webml-polyfill/issues/1273)
+
 
 ### Emotion   Analysis
-Emotion   Analysis | clDNN | DNNL | IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-SSD MobileNet v1(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736) | Yes | Yes
-SSD MobileNet   v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736) | Yes | Yes
-SSDLite   MobileNet v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736) | Yes | Yes
-Tiny Yolo   v2(TFLite) | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | Yes | Yes
+
+Emotion   Analysis | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD
+-- | -- | -- | -- | -- | -- | -- | --
+SSD MobileNet v1(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736) | [#1274](https://github.com/intel/webml-polyfill/issues/1274)
+SSD MobileNet   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736) | [#1274](https://github.com/intel/webml-polyfill/issues/1274)
+SSDLite   MobileNet v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#541](https://github.com/intel/webml-polyfill/issues/541) | [#782](https://github.com/intel/webml-polyfill/issues/752) | [#783](https://github.com/intel/webml-polyfill/issues/736) | [#1274](https://github.com/intel/webml-polyfill/issues/1274)
+Tiny Yolo   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+
+
 
 ### Speech   Commands
-Speech   Commands | clDNN | DNNL | IE-clDNN | IE-MKLDNN | WASM | WebGL
--- | -- | -- | -- | -- | -- | --
-KWS CNN(TFLite) | [#936](https://github.com/intel/webml-polyfill/issues/936) | [#935](https://github.com/intel/webml-polyfill/issues/935) | [#937](https://github.com/intel/webml-polyfill/issues/937) | [#937](https://github.com/intel/webml-polyfill/issues/937) | Yes | Yes
 
+Speech   Commands | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD | IE-GNA
+-- | -- | -- | -- | -- | -- | -- | -- | --
+KWS CNN(TFLite) | Yes | Yes | [#936](https://github.com/intel/webml-polyfill/issues/936) | [#935](https://github.com/intel/webml-polyfill/issues/935) | [#937](https://github.com/intel/webml-polyfill/issues/937) | [#937](https://github.com/intel/webml-polyfill/issues/937) | [#937](https://github.com/intel/webml-polyfill/issues/937) | [#937](https://github.com/intel/webml-polyfill/issues/937)
+KWS   DNN(OpenVINO) | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes | [#1276](https://github.com/intel/webml-polyfill/issues/1276)
+
+
+
+### Speech   Recognition
+
+Speech   Recognition | WASM | WebGL | clDNN | DNNL | IE-clDNN | IE-MKLDNN | IE-MYRIAD | IE-GNA
+-- | -- | -- | -- | -- | -- | -- | -- | --
+wsj_dnn5b | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes | Yes
 
 
 ## macOS:
 
 ### Image   Classification
-Image   Classification | MPS | BNNS | DNNL | WASM | WebGL
+
+Image   Classification | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-MobileNet   v1(TFLite) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-MobileNet v1 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-MobileNet v2(TFLite) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-MobileNet v2 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
+MobileNet   v1(TFLite) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+MobileNet v1 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74)
+MobileNet v2(TFLite) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+MobileNet v2 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74)
 SqueezeNet(TFLite) | Yes | Yes | Yes | Yes | Yes
 Inception v3(TFLite) | Yes | Yes | Yes | Yes | Yes
-Inception v3 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
+Inception v3 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74)
 Inception v4(TFLite) | Yes | Yes | Yes | Yes | Yes
-Inception v4 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
+Inception v4 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74)
 Inception Resnet v2(TFLite) | Yes | Yes | Yes | Yes | Yes
 SqueezeNet(ONNX) | Yes | Yes | Yes | Yes | Yes
-MobileNet v2(ONNX) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
+MobileNet v2(ONNX) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
 ResNet50 v1(ONNX) | Yes | Yes | Yes | Yes | Yes
 ResNet50 v2(ONNX) | Yes | Yes | Yes | Yes | Yes
-Inception v2(ONNX) | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-DenseNet 121(ONNX) | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-SqueezeNet(OpenVINO) | Yes | Yes | [#866](https://github.com/intel/webml-polyfill/issues/866) | Yes | Yes
-MobileNet v1(OpenVINO) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-MobileNet v2(OpenVINO) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
+Inception v2(ONNX) | Yes | Yes | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+DenseNet 121(ONNX) | Yes | Yes | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+SqueezeNet(OpenVINO) | Yes | Yes | Yes | Yes | [#866](https://github.com/intel/webml-polyfill/issues/866)
+MobileNet v1(OpenVINO) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+MobileNet v2(OpenVINO) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
 ResNet50 v1(OpenVINO) | Yes | Yes | Yes | Yes | Yes
-DenseNet 121(OpenVINO) | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
+DenseNet 121(OpenVINO) | Yes | Yes | Yes | [#1000](https://github.com/intel/webml-polyfill/issues/1000) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
 Inception v2(OpenVINO) | Yes | Yes | Yes | Yes | Yes
 Inception v4(OpenVINO) | Yes | Yes | Yes | Yes | Yes
 
+
 ### Person/Object   Detection
-Person/Object   Detection | MPS | BNNS | DNNL | WASM | WebGL
+
+Person/Object   Detection | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-SSD   MobileNet v1(TFLite) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-SSD MobileNet v1 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-SSD MobileNet v2(TFLite) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-SSD MobileNet v2 Quant(TFLite) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74)
-SSDLite MobileNet v2(TFLite) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-Tiny Yolo v2 COCO(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-Tiny Yolo v2 VOC(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
+SSD   MobileNet v1(TFLite) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+SSD MobileNet v1 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74)
+SSD MobileNet v2(TFLite) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+SSD MobileNet v2 Quant(TFLite) | Yes | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#74](https://github.com/intel/webml-polyfill/issues/74) | [#730](https://github.com/intel/webml-polyfill/issues/730) | [#74](https://github.com/intel/webml-polyfill/issues/74)
+SSDLite MobileNet v2(TFLite) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+Tiny Yolo v2 COCO(TFLite) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+Tiny Yolo v2 VOC(TFLite) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+
 
 ### Semantic   Segmentation
-Semantic   Segmentation | MPS | BNNS | DNNL | WASM | WebGL
+
+Semantic   Segmentation | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-DeepLab  224 | [#1087](https://github.com/intel/webml-polyfill/issues/1087) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes
-DeepLab  224 Atrous | [#1087](https://github.com/intel/webml-polyfill/issues/1087) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes
-DeepLab  257 | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes
-DeepLab  257 Atrous | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes
-DeepLab  321 | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes
-DeepLab  321 Atrous | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes
-DeepLab  513 | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes
-DeepLab  513 Atrous | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461) | Yes | Yes
+DeepLab  224(TFLite) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  224   Atrous(TFLite) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  257(TFLite) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  257   Atrous(TFLite) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  321(TFLite) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  321   Atrous(TFLite) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  513(TFLite) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  513   Atrous(TFLite) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  224   Atrous(OpenVINO) | Yes | Yes | [#1282](https://github.com/intel/webml-polyfill/issues/1282) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  257   Atrous(OpenVINO) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  321   Atrous(OpenVINO) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+DeepLab  513   Atrous(OpenVINO) | Yes | Yes | [#447](https://github.com/intel/webml-polyfill/issues/447) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#461](https://github.com/intel/webml-polyfill/issues/461)
+
+
 
 ### Skeleton   Detection
-Skeleton   Detection | MPS | BNNS | DNNL | WASM | WebGL
+
+
+Skeleton   Detection | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-PoseNet | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
+PoseNet | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+
 
 ### Face   Recognition
-Face   Recognition | MPS | BNNS | DNNL | WASM | WebGL
+
+Face   Recognition | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-SSD   MobileNet v1 Face(TFLite) + FaceNet(OpenVINO) | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-SSD   MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-SSDLite   MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-Tiny   Yolo v2 Face(TFLite) + FaceNet(OpenVINO) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-SSD   MobileNet v1 Face(TFLite) + Face Reidentification(OpenVINO) | [#1123](https://github.com/intel/webml-polyfill/issues/1123) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-SSD   MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-SSDLite   MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
-Tiny   Yolo v2 Face(TFLite) + Face Reidentification(OpenVINO) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
+SSD   MobileNet v1 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+SSD MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+SSDLite MobileNet v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+Tiny Yolo v2 Face(TFLite) + FaceNet(OpenVINO) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+SSD MobileNet v1 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | [#1123](https://github.com/intel/webml-polyfill/issues/1123) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+SSD MobileNet v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+SSDLite MobileNet v2 Face(TFLite) + Face   Reidentification(OpenVINO) | Yes | Yes | Yes | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+Tiny Yolo v2 Face(TFLite) + Face Reidentification(OpenVINO) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+
+
 
 ### Facial   Landmark Detection
-Facial   Landmark Detection | MPS | BNNS | DNNL | WASM | WebGL
+
+Facial   Landmark Detection | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-SSD MobileNet v1(TFLite) | [#969](https://github.com/intel/webml-polyfill/issues/969) | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-SSD MobileNet   v2(TFLite) | [#969](https://github.com/intel/webml-polyfill/issues/969) | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-SSDLite   MobileNet v2(TFLite) | [#969](https://github.com/intel/webml-polyfill/issues/969) | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes | Yes | Yes
-Tiny Yolo   v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
+SSD MobileNet v1(TFLite) | Yes | Yes | [#969](https://github.com/intel/webml-polyfill/issues/969) | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+SSD MobileNet   v2(TFLite) | Yes | Yes | [#969](https://github.com/intel/webml-polyfill/issues/969) | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+SSDLite   MobileNet v2(TFLite) | Yes | Yes | [#969](https://github.com/intel/webml-polyfill/issues/969) | [#368](https://github.com/intel/webml-polyfill/issues/368) | Yes
+Tiny Yolo   v2(TFLite) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+
 
 ### Super   Resolution
-Super   Resolution | MPS | BNNS | DNNL | WASM | WebGL
+
+Super   Resolution | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-SRGAN 96x4 | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#638](https://github.com/intel/webml-polyfill/issues/638) | [#640](https://github.com/intel/webml-polyfill/issues/640) | Yes | Yes
-SRGAN 128x4 | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#638](https://github.com/intel/webml-polyfill/issues/638) | [#640](https://github.com/intel/webml-polyfill/issues/640) | Yes | Yes
+SRGAN 96x4 | Yes | Yes | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#638](https://github.com/intel/webml-polyfill/issues/638) | [#640](https://github.com/intel/webml-polyfill/issues/640)
+SRGAN 128x4 | Yes | Yes | [#637](https://github.com/intel/webml-polyfill/issues/637) | [#638](https://github.com/intel/webml-polyfill/issues/638) | [#640](https://github.com/intel/webml-polyfill/issues/640)
+
 
 ### Emotion   Analysis
-Emotion   Analysis | MPS | BNNS | DNNL | WASM | WebGL
+
+Emotion   Analysis | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-SSD MobileNet v1(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
-SSD MobileNet   v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
-SSDLite   MobileNet v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541) | Yes | Yes
-Tiny Yolo   v2(TFLite) | [#627](https://github.com/intel/webml-polyfill/issues/627) |[#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | Yes | Yes
+SSD MobileNet v1(TFLite) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541)
+SSD MobileNet   v2(TFLite) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541)
+SSDLite   MobileNet v2(TFLite) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#368](https://github.com/intel/webml-polyfill/issues/368) | [#541](https://github.com/intel/webml-polyfill/issues/541)
+Tiny Yolo   v2(TFLite) | Yes | Yes | [#627](https://github.com/intel/webml-polyfill/issues/627) | [#628](https://github.com/intel/webml-polyfill/issues/628) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130)
+
+
 
 ### Speech   Commands
-Speech   Commands | MPS | BNNS | DNNL | WASM | WebGL
+
+Speech   Commands | WASM | WebGL | MPS | BNNS | DNNL
 -- | -- | -- | -- | -- | --
-KWS CNN(TFLite) | Yes | [#941](https://github.com/intel/webml-polyfill/issues/941) | [#935](https://github.com/intel/webml-polyfill/issues/935) | Yes | Yes
+KWS CNN(TFLite) | Yes | Yes | Yes | [#941](https://github.com/intel/webml-polyfill/issues/941) | [#935](https://github.com/intel/webml-polyfill/issues/935)
+KWS DNN(OpenVINO) | Yes | Yes | Yes | Yes | Yes
 
 
+### Speech   Recognition
+
+Speech   Recognition | WASM | WebGL | MPS | BNNS | DNNL
+-- | -- | -- | -- | -- | --
+wsj_dnn5b | Yes | Yes | Yes | Yes | Yes
+
+
+
+# Test Environments
+* **WebML-Polyfill Commit**: [ccb6193](https://github.com/intel/webml-polyfill/commit/ccb61935a2c09b247decd1f152f99da00e8dae02)
+* **Chromium Nightly Build**: [ee68e8f (79.0.3917.0)](https://github.com/otcshare/chromium-src/commit/ee68e8fe0c3bd0a6196018954a3c3fb17a384917)
 
 ## Android:
 
