@@ -9,9 +9,6 @@ Linux Ubuntu   16.04 | Dell XPS 13 | Intel i7-8550U | Intel UHD Graphics   620 |
 macOS 10.15.4 | MacBook Pro | Intel i5-8259U | Intel Iris Plus   Graphics 655 | 16GB
 Android 9 | Samsung Galaxy Note   10+ | SDM 855 Octa-Core   SDR8150 | Qualcomm Adreno 640 | 12GB
 
-# Test Environments
-* **WebML-Polyfill Commit**: [58db335](https://github.com/intel/webml-polyfill/commit/58db335267a9c1232efee0282e01cc4f11f614d7)
-* **Chromium Nightly Build**: [74a844d (79.0.3917.0)](https://github.com/otcshare/chromium-src/commit/74a844d6756e53fb5d13cc119aa882a4b0ad5bc6)
 
 
 # Example Results:
@@ -58,6 +55,11 @@ Android 9 | Samsung Galaxy Note   10+ | SDM 855 Octa-Core   SDR8150 | Qualcomm A
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution-3)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis-3)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands-3)
+
+# Test Environments
+* **WebML-Polyfill Commit**: [58db335](https://github.com/intel/webml-polyfill/commit/58db335267a9c1232efee0282e01cc4f11f614d7)
+* **Chromium Nightly Build**: [74a844d (79.0.3917.0)](https://github.com/otcshare/chromium-src/commit/74a844d6756e53fb5d13cc119aa882a4b0ad5bc6)
+
 ## Windows:
 
 ### Image   Classification
