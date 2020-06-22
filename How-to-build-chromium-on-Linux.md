@@ -85,4 +85,4 @@ You can replace Default with another name, but it should be a subdirectory of ou
 
 ## 8. Run Chromium
 * Once it is built, you can simply run the browser:  
-`$ out/Default/chrome`
+`$ out/Default/chrome-wrapper`
