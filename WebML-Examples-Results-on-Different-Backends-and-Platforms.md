@@ -469,8 +469,8 @@ wsj_dnn5b | Yes | Yes | Yes | Yes | Yes
 
 
 # Test Environments
-* **WebML-Polyfill Commit**: [ccb6193](https://github.com/intel/webml-polyfill/commit/ccb61935a2c09b247decd1f152f99da00e8dae02)
-* **Chromium Nightly Build**: [ee68e8f (79.0.3917.0)](https://github.com/otcshare/chromium-src/commit/ee68e8fe0c3bd0a6196018954a3c3fb17a384917)
+* **WebML-Polyfill Commit**: [45a14e1](https://github.com/intel/webml-polyfill/commit/45a14e157f9fa89a316a55f3b6f3f863ae8e77f4)
+* **Chromium Nightly Build**: [6f1b378 (79.0.3917.0)](https://github.com/otcshare/chromium-src/commit/6f1b3781e77ac865a8b2c0cc72537f6f90ea56f9)
 
 ## Android:
 
