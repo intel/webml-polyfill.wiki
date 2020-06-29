@@ -16,7 +16,7 @@ The [Chromium Command Line](https://github.com/intel/webml-polyfill/wiki/Propose
 
 | Chromium Command Line| FAST_SINGLE_ANSWER | SUSTAINED_SPEED | LOW_POWER |
 | ------------------------------ | ------------- | ------------- | ------------- |
-| w/o --use-dml | DNNL| clDNN |  |
+| w/o | DNNL| clDNN |  |
 
 ### Prerequisites
 Install and update graphic driver (Intel Graphic Driver) for clDNN
@@ -55,6 +55,8 @@ and select `SUSTAINED_SPEED` backend
 
 
 ### Steps
+There is a workaround for `ULTRA_LOW_POWER(IE-GNA)`. Please `set "PATH=\path\to\Chrome-bin\79.0.3917.0;%PATH%" ` before testing ([#1266](https://github.com/intel/webml-polyfill/issues/1266)).
+
 Run Chromium: 
 
    `chrome.exe --no-sandbox --use-inference-engine`
