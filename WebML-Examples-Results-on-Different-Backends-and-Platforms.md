@@ -4,12 +4,13 @@
 
 Platform | Device Name | CPU | GPU | Memory
 -- | -- | -- | -- | --
-Windows   10(2004.19635.1) | Dell XPS 13 | Intel i5-8250U | Intel UHD Graphics   620(Driver: 27.20.100.7988) | 8GB
+Windows   10(2004.19635.1) | Dell XPS 13 | Intel i5-8250U | Intel UHD Graphics   620 (Driver: 27.20.100.7988) | 8GB
+Windows   10(1909.18363.778) | acer Swift 3 | Intel i5-1035G4 | Intel Iris Plus Graphics (Driver: 7463) | 8GB
 Linux Ubuntu   16.04 | Dell XPS 13 | Intel i7-8550U | Intel UHD Graphics   620 | 16GB
 macOS 10.15.4 | MacBook Pro | Intel i5-8259U | Intel Iris Plus   Graphics 655 | 16GB
 Android 10 | Google Pixel 2 XL | Qualcomm Snapdragon 835 | Qualcomm Adreno 540 | 4GB
 
-
+Note: `acer Swift 3` device is for IE-GNA testing.
 
 # Example Results:
 * [Windows](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#windows)
@@ -192,7 +193,7 @@ Tiny Yolo   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyf
 Speech   Commands | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN | IE-GNA
 -- | -- | -- | -- | -- | -- | -- | -- | --
 KWS CNN(TFLite) | Yes | Yes | [#936](https://github.com/intel/webml-polyfill/issues/936) | [#935](https://github.com/intel/webml-polyfill/issues/935) | Yes | [#1277](https://github.com/intel/webml-polyfill/issues/1277) | [#1277](https://github.com/intel/webml-polyfill/issues/1277) | N/A
-KWS DNN(OpenVINO) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | [#1266](https://github.com/intel/webml-polyfill/issues/1266)
+KWS DNN(OpenVINO) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes
 
 
 
@@ -201,7 +202,8 @@ KWS DNN(OpenVINO) | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/inte
 
 Speech   Recognition | WASM | WebGL | clDNN | DNNL | DirectML | IE-clDNN | IE-MKLDNN | IE-GNA
 -- | -- | -- | -- | -- | -- | -- | -- | --
-wsj_dnn5b | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | [#1266](https://github.com/intel/webml-polyfill/issues/1266)
+wsj_dnn5b | Yes | Yes | Yes | Yes | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | Yes | Yes
+
 
 
 ## Linux:
