@@ -96,6 +96,7 @@ and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER` or `ULTRA_LOW_POWER`
 
 ### Steps
 Install [Openvino 2020.3 LTS](https://software.intel.com/content/www/us/en/develop/articles/openvino-2020-3-lts-relnotes.html) version following [the steps](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html) and [set the environment variables](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html#set-the-environment-variables).
+
 Run Chromium: 
 
    `/usr/bin/chromium-browser-unstable --no-sandbox --use-inference-engine`
