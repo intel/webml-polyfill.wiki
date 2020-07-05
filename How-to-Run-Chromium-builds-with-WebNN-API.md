@@ -53,9 +53,10 @@ and select `SUSTAINED_SPEED` backend
 | ------------------------------ | ------------- | ------------- | ------------- |
 | --use-inference-engine | IE-MKLDNN | IE-clDNN |  IE-GNA |
 
+### Prerequisites
+Install [Openvino 2020.3 LTS](https://software.intel.com/content/www/us/en/develop/articles/openvino-2020-3-lts-relnotes.html) version following [the steps](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_windows.html) and [set the environment variables](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_windows.html#set-the-environment-variables).
 
 ### Steps
-Install [Openvino 2020.3 LTS](https://software.intel.com/content/www/us/en/develop/articles/openvino-2020-3-lts-relnotes.html) version following [the steps](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_windows.html) and [set the environment variables](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_windows.html#set-the-environment-variables).
 
 Run Chromium: 
 
@@ -92,10 +93,10 @@ and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER` or `ULTRA_LOW_POWER`
 | --use-inference-engine | IE-MKLDNN | IE-clDNN |  IE-MYRIAD | IE-GNA |
 
 ### Prerequisites
-   Please follow the [steps of OpenVINO](https://github.com/intel/webml-polyfill/wiki/Steps-of-installing-OpenVINO-for-chromium-ml-on-Linux) to install the dependencies and driver 
+   1. Please follow the [steps of OpenVINO](https://github.com/intel/webml-polyfill/wiki/Steps-of-installing-OpenVINO-for-chromium-ml-on-Linux) to install the dependencies and driver.
+   2. Install [Openvino 2020.3 LTS](https://software.intel.com/content/www/us/en/develop/articles/openvino-2020-3-lts-relnotes.html) version following [the steps](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html) and [set the environment variables](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html#set-the-environment-variables).
 
 ### Steps
-Install [Openvino 2020.3 LTS](https://software.intel.com/content/www/us/en/develop/articles/openvino-2020-3-lts-relnotes.html) version following [the steps](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html) and [set the environment variables](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html#set-the-environment-variables).
 
 Run Chromium: 
 
