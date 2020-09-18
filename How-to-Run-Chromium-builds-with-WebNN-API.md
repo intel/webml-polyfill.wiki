@@ -71,7 +71,7 @@ and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER` or `ULTRA_LOW_POWER`
 | w/o --use-inference-engine | DNNL| clDNN |  |
 
 ### Prerequisites
-   Please follow the [steps of OpenVINO](https://github.com/intel/webml-polyfill/wiki/Steps-of-installing-OpenVINO-for-chromium-ml-on-Linux) to install the dependencies and driver 
+   Please follow the [How-to-Install-the-Graphics-Driver-for-OpenCL-on-Linux-to-Run-WebNN-clDNN-Backend](https://github.com/intel/webml-polyfill/wiki/How-to-Install-the-Graphics-Driver-for-OpenCL-on-Linux-to-Run-WebNN-clDNN-Backend) to install the dependencies and driver.
 
 ### Steps
 1. Install the Chromium binary chromium-browser-unstable_xx.x.xxxx.x-x_amd64.deb for Linux Ubuntu:
@@ -93,8 +93,7 @@ and select `SUSTAINED_SPEED` or `FAST_SINGLE_ANSWER` or `ULTRA_LOW_POWER`
 | --use-inference-engine | IE-MKLDNN | IE-clDNN |  IE-MYRIAD | IE-GNA |
 
 ### Prerequisites
-   1. Please follow the [How-to-Install-the-Graphics-Driver-for-OpenCL-on-Linux-to-Run-WebNN-clDNN-Backend](https://github.com/intel/webml-polyfill/wiki/How-to-Install-the-Graphics-Driver-for-OpenCL-on-Linux-to-Run-WebNN-clDNN-Backend) to install the dependencies and driver.
-   2. Install [Openvino 2020.3 LTS](https://software.intel.com/content/www/us/en/develop/articles/openvino-2020-3-lts-relnotes.html) version following [the steps](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html) and [set the environment variables](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html#set-the-environment-variables).
+   Install [Openvino 2020.3 LTS](https://software.intel.com/content/www/us/en/develop/articles/openvino-2020-3-lts-relnotes.html) version following [the steps](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html) and [set the environment variables](https://docs.openvinotoolkit.org/2020.3/_docs_install_guides_installing_openvino_linux.html#set-the-environment-variables).
 
 ### Steps
 
