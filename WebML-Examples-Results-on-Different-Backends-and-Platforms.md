@@ -32,7 +32,7 @@ Note: `acer Swift 3` device is for IE-GNA testing.
   * [Skeleton Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#skeleton---detection-1)
   * [Face Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#face---recognition-1)
   * [Facial Landmark Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#facial---landmark-detection-1)
-  * [Style Transfer](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#style-transfer)
+  * [Style Transfer](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#style-transfer-1)
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution-1)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis-1)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands-1)
