@@ -20,6 +20,7 @@ Note: `acer Swift 3` device is for IE-GNA testing.
   * [Skeleton Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#skeleton---detection)
   * [Face Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#face---recognition)
   * [Facial Landmark Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#facial---landmark-detection)
+  * [Style Transfer](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#style-transfer)
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands)
@@ -31,6 +32,7 @@ Note: `acer Swift 3` device is for IE-GNA testing.
   * [Skeleton Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#skeleton---detection-1)
   * [Face Recognition](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#face---recognition-1)
   * [Facial Landmark Detection](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#facial---landmark-detection-1)
+  * [Style Transfer](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#style-transfer)
   * [Super Resolution](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#super---resolution-1)
   * [Emotion Analysis](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#emotion---analysis-1)
   * [Speech Commands](https://github.com/intel/webml-polyfill/wiki/WebML-Examples-Results-on-Different-Backends-and-Platforms#speech---commands-1)
@@ -164,6 +166,12 @@ SSDLite   MobileNet v2(TFLite) | Yes | Yes | [#800](https://github.com/intel/web
 Tiny Yolo   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#842](https://github.com/intel/webml-polyfill/issues/842) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725)
 
 
+### Style Transfer
+
+Style Transfer | WASM | WebGL
+-- | -- | --
+Fast Style Transfer(TFLite) | [#1392](https://github.com/intel/webml-polyfill/issues/1392)| Yes
+Fast Style Transfer(ONNX) | [#1392](https://github.com/intel/webml-polyfill/issues/1392) | Yes
 
 
 ### Super   Resolution
@@ -302,6 +310,14 @@ SSD MobileNet v1(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-pol
 SSD MobileNet   v2(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727) | [#1275](https://github.com/intel/webml-polyfill/issues/1275)
 SSDLite   MobileNet v2(TFLite) | Yes | Yes | [#800](https://github.com/intel/webml-polyfill/issues/800) | Yes | [#750](https://github.com/intel/webml-polyfill/issues/750) | [#727](https://github.com/intel/webml-polyfill/issues/727) | [#1275](https://github.com/intel/webml-polyfill/issues/1275)
 Tiny Yolo   v2(TFLite) | Yes | Yes | [#629](https://github.com/intel/webml-polyfill/issues/629) | [#630](https://github.com/intel/webml-polyfill/issues/630)     [#1130](https://github.com/intel/webml-polyfill/issues/1130) | [#751](https://github.com/intel/webml-polyfill/issues/751) | [#725](https://github.com/intel/webml-polyfill/issues/725) | [#1271](https://github.com/intel/webml-polyfill/issues/1271)
+
+
+### Style Transfer
+
+Style Transfer | WASM | WebGL
+-- | -- | --
+Fast Style Transfer(TFLite) | [#1392](https://github.com/intel/webml-polyfill/issues/1392)| [#1394](https://github.com/intel/webml-polyfill/issues/1394)
+Fast Style Transfer(ONNX) | [#1392](https://github.com/intel/webml-polyfill/issues/1392) | [#1394](https://github.com/intel/webml-polyfill/issues/1394)
 
 
 ### Super   Resolution
