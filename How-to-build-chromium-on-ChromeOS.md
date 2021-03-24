@@ -32,7 +32,7 @@ Most development is done on Ubuntu (currently 14.04, Trusty Tahr). There are som
 `  {`  
 `    "url": "http://github.com/otcshare/chromium-src.git@webml",`  
 `    "managed": False,`  
-`    "name": "chromium-src",`  
+`    "name": "src",`  
 `    "deps_file": ".DEPS.git",`  
 `    "custom_deps": {},`  
 `  },`  
